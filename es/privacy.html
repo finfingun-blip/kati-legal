@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Política de privacidad de Kati</title><style>body{font-family:system-ui,-apple-system,'Segoe UI','Noto Sans','Noto Sans Thai','Noto Sans Arabic',sans-serif;max-width:760px;margin:0 auto;padding:24px 18px 64px;line-height:1.65;color:#222}h1{font-size:1.6em}h2{font-size:1.25em;margin-top:1.6em}h3{font-size:1.05em}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ddd;padding:6px 8px;text-align:start;vertical-align:top}nav{font-size:.9em;margin-bottom:18px}nav a{margin-inline-end:10px}code{background:#f4f4f4;padding:0 3px;border-radius:3px}a{color:#c2185b}</style></head><body><nav><a href="../en/privacy.html" lang="en">English</a> <a href="../th/privacy.html" lang="th">ไทย</a> <a href="../id/privacy.html" lang="id">Bahasa Indonesia</a> <a href="../vi/privacy.html" lang="vi">Tiếng Việt</a> <a href="../ms/privacy.html" lang="ms">Bahasa Melayu</a> <a href="../ar/privacy.html" lang="ar">العربية</a> <a href="../es/privacy.html" lang="es">Español</a> <a href="../pt-BR/privacy.html" lang="pt-BR">Português (Brasil)</a></nav>
+<h1>Política de privacidad de Kati</h1>
+<p><strong>Fecha de entrada en vigor:</strong> 10 December 2026</p>
+<p><strong>App:</strong> Kati: Photo Editor &amp; ID Photo (Android, paquete <code dir="ltr">com.mopu.app</code>)</p>
+<p><strong>Proveedor:</strong> Nakarin Kachatan (Lingora Lab), Tailandia ("nosotros")</p>
+<p><strong>Contacto:</strong> <a dir="ltr" href="mailto:hello.lingora@gmail.com">hello.lingora@gmail.com</a></p>
+<p>Kati es un editor de fotos. La mayoría de las funciones se ejecutan por completo en tu teléfono. Esta política explica qué sale de tu teléfono, por qué y cómo puedes borrarlo.</p>
+<h2>1. Resumen</h2>
+<ul>
+<li><strong>Edición en el dispositivo:</strong> la edición, las herramientas de belleza, los looks de rostro, el ajuste de cuerpo, el borrado de fondo, las fotos de documento, los filtros y los collages se ejecutan en tu teléfono. Estas fotos <strong>no se suben</strong>.</li>
+<li><strong>Foto de perfil con IA:</strong> solo cuando usas <strong>Foto de perfil con IA</strong>, la foto que eliges se envía a nuestro servidor y a nuestro proveedor de IA (OpenAI, o fal como respaldo cuando OpenAI no está disponible o está saturado) para crear el resultado. Se borra después del procesamiento.</li>
+<li><strong>Sin cuenta:</strong> no pedimos tu nombre, correo ni número de teléfono. La app usa un ID anónimo creado al instalarla.</li>
+<li><strong>Pagos:</strong> Google Play gestiona todos los pagos. Nunca vemos los datos de tu tarjeta.</li>
+<li><strong>Estadísticas de uso:</strong> conteos anónimos de qué herramientas se usan, para mejorar la app. Puedes desactivarlas en Configuración.</li>
+<li><strong>Elimina cuando quieras:</strong> en <strong>Yo → Configuración → Eliminar mis datos</strong>.</li>
+</ul>
+<h2>2. Acceso a fotos y permisos</h2>
+<ul>
+<li>Kati usa el selector de fotos de Android. La app ve <strong>solo las fotos que eliges</strong>, no toda tu galería.</li>
+<li><strong>Cámara:</strong> se usa solo cuando abres la cámara dentro de Kati.</li>
+<li><strong>Guardado:</strong> las fotos guardadas van a <code dir="ltr">Pictures/Kati</code> y los PDF de fotos de documento a <code dir="ltr">Documents/Kati</code>.</li>
+<li>Kati no pide permiso para leer todas tus fotos o archivos.</li>
+</ul>
+<h2>3. Datos que procesamos</h2>
+<h3>3.1 Fotos usadas para Foto de perfil con IA</h3>
+<ul>
+<li><strong>Qué enviamos:</strong> la única foto que eliges para un estilo de la Foto de perfil con IA.</li>
+<li><strong>A dónde va:</strong> a nuestro servidor en Google Cloud en Bangkok, Tailandia, y luego a OpenAI (nuestro proveedor principal de imágenes con IA) para crear el resultado. Cuando OpenAI no está disponible o está saturado, la misma foto se envía a fal (fal.ai, nuestro proveedor de respaldo, que usa el modelo de imágenes FLUX).</li>
+<li><strong>Cuánto tiempo la guardamos:</strong> borramos la foto y el resultado de nuestro servidor justo después del procesamiento. No usamos tus fotos para entrenar modelos. OpenAI procesa la imagen según su política de datos de API y puede conservar datos de API por un tiempo limitado para detectar abusos antes de borrarlos. Cuando se usa fal, le pedimos que no guarde la solicitud y que borre el archivo del resultado en 10 minutos; fal procesa la imagen según su <a href="https://fal.ai/privacy">política de privacidad</a> y puede conservar algunos registros del servicio.</li>
+<li><strong>Reportar un resultado:</strong> si tocas "Reportar este resultado", solo recibimos el estilo, el motivo que elegiste y el número de solicitud. Nunca la foto.</li>
+<li><strong>Base legal (EEE/Reino Unido):</strong> prestar el servicio que pediste.</li>
+</ul>
+<h3>3.2 ID anónimo de la app y fotos con IA</h3>
+<ul>
+<li>Usamos Firebase Anonymous Authentication para crear un ID aleatorio para tu instalación.</li>
+<li>Nuestro servidor guarda este ID junto con tus fotos con IA restantes y tu historial de la Foto de perfil con IA (nombres de estilo y fechas, no fotos).</li>
+<li>Así tus fotos con IA se conservan al reiniciar la app. No está vinculado a tu nombre ni a tu cuenta de Google.</li>
+</ul>
+<h3>3.3 Compras (Kati Premium)</h3>
+<ul>
+<li>Google Play procesa las compras.</li>
+<li>Para darte las fotos con IA de Premium, nuestro servidor recibe de la app el token de compra y el ID del producto, y los verifica con Google Play.</li>
+<li>Guardamos el estado de la suscripción, el plan y la fecha de renovación con tu ID anónimo.</li>
+<li>No recibimos tus datos de pago.</li>
+<li><strong>Paquetes de fotos con IA:</strong> compras únicas a través de Google Play (no son una suscripción y no se renuevan automáticamente). Nuestro servidor recibe el token de compra y el ID del producto, los verifica con Google Play y agrega las fotos a tu ID anónimo. Las fotos del paquete no vencen. Para que puedas restaurar los paquetes después de borrar la app o cambiar de teléfono, nuestro servidor también guarda el número de pedido de Google Play de cada paquete con tu ID anónimo.</li>
+</ul>
+<h3>3.4 Integridad de la app y ajustes</h3>
+<ul>
+<li><strong>Integridad de la app:</strong> usamos Firebase App Check para confirmar que las solicitudes vienen de la app genuina. Esto ayuda a evitar el abuso de las fotos con IA.</li>
+<li><strong>Configuración remotos:</strong> usamos Firebase Remote Config para activar o desactivar funciones. Esto descarga ajustes a tu teléfono y no sube tus datos personales.</li>
+</ul>
+<h3>3.5 Registros contra abusos</h3>
+<ul>
+<li>Para evitar el abuso de la Foto de perfil con IA y las restauraciones de paquetes o los reembolsos repetidos, nuestro servidor guarda un contador mínimo vinculado a tu ID anónimo y a las comprobaciones de integridad del dispositivo.</li>
+<li>Este contador se conserva incluso después de usar "Eliminar mis datos". Sin él, alguien podría reiniciar la app una y otra vez para saltarse estos límites.</li>
+<li>El contador no contiene fotos ni datos personales.</li>
+</ul>
+<h3>3.6 Estadísticas de uso (Firebase Analytics)</h3>
+<ul>
+<li><strong>Qué recopilamos:</strong> eventos anónimos como abrir la app, abrir o aplicar una herramienta (solo su nombre), guardar (la cantidad de herramientas usadas), abrir la página Premium o la hoja de paquetes (desde qué pantalla) y una compra completada (solo el ID del producto).</li>
+<li><strong>Nunca se recopila:</strong> tus fotos, el texto que escribes, nombres de archivos ni tu ubicación. Sin ID de publicidad, sin Google Signals y sin un ID de usuario vinculado a ti.</li>
+<li><strong>Por qué:</strong> para saber qué herramientas usa la gente y dónde se puede mejorar la app. Base legal (EEE/Reino Unido): tu consentimiento. En otros lugares: nuestro interés legítimo en mejorar la app.</li>
+<li><strong>EEE, Reino Unido y Suiza:</strong> no se recopila nada a menos que aceptes en el formulario de consentimiento de Google.</li>
+<li><strong>Desactivar:</strong> <strong>Yo → Configuración → Enviar estadísticas de uso anónimas</strong>. El envío se detiene al instante. "Eliminar mis datos" también restablece el ID de estadísticas.</li>
+<li><strong>Conservación:</strong> 2 meses en Google Analytics y luego se eliminan.</li>
+</ul>
+<h2>4. Lo que no hacemos</h2>
+<ul>
+<li>No vendemos tus datos personales.</li>
+<li>No subimos tu galería ni ninguna foto que no hayas elegido para Foto de perfil con IA.</li>
+<li>No usamos tus fotos para entrenar modelos de IA.</li>
+<li>No usamos datos faciales para identificarte. Los puntos del rostro que usan las herramientas de belleza se calculan en tu teléfono y no se guardan ni se envían.</li>
+<li>No usamos IDs de publicidad y Kati no muestra anuncios.</li>
+</ul>
+<h2>5. Compartir datos</h2>
+<ul>
+<li><strong>Proveedores de servicios</strong> que ayudan a operar la app: Google (Firebase, Cloud Run, Google Play), OpenAI (creación de imágenes de la Foto de perfil con IA) y fal (creación de imágenes con IA de respaldo, cuando OpenAI no está disponible o está saturado).</li>
+<li><strong>Motivos legales:</strong> podemos compartir datos si la ley lo exige.</li>
+<li><strong>Lo que tú decides compartir:</strong> cuando compartes una foto o un clip de antes/después en otra app, como TikTok, Instagram, Facebook o X, se aplica la política de privacidad de esa app.</li>
+</ul>
+<h2>6. Transferencias internacionales</h2>
+<ul>
+<li>Nuestro servidor está en Tailandia. Google, OpenAI y fal pueden procesar datos en otros países, incluido Estados Unidos.</li>
+<li>Cuando se requiere, estas transferencias están protegidas por las cláusulas contractuales tipo de los proveedores.</li>
+</ul>
+<h2>7. Conservación</h2>
+<table><thead><tr><th>Datos</th><th>Cuánto tiempo los guardamos</th></tr></thead><tbody><tr><td>Foto y resultado de la Foto de perfil con IA</td><td>Se borran justo después del procesamiento en nuestro servidor</td></tr><tr><td>Historial de la Foto de perfil con IA</td><td>Hasta que lo borres o uses "Eliminar mis datos"</td></tr><tr><td>Fotos con IA de Premium y estado de la suscripción</td><td>Mientras la app esté instalada; las fotos con IA de Premium vuelven al restaurar tu compra</td></tr><tr><td>Paquetes de fotos con IA: fotos restantes y números de pedido de Google Play</td><td>Mientras queden fotos del paquete, más 24 meses, para poder restaurarlas</td></tr><tr><td>Reportes de resultados (estilo, motivo, número de solicitud)</td><td>Hasta 24 meses</td></tr><tr><td>Contador contra abusos</td><td>Hasta 24 meses</td></tr><tr><td>Estadísticas de uso</td><td>2 meses (Google Analytics) y luego se eliminan</td></tr><tr><td>Datos en tu teléfono</td><td>Hasta que los borres o desinstales la app</td></tr></tbody></table>
+<h2>8. Tus opciones y derechos</h2>
+<ul>
+<li><strong>Borrar:</strong> en la app, ve a <strong>Yo → Configuración → Eliminar mis datos</strong>. Esto elimina favoritos, ajustes e historial de la Foto de perfil con IA en tu teléfono y en nuestro servidor, y restablece el ID de estadísticas. Se conservan tus fotos guardadas, tu suscripción Premium, tus fotos con IA restantes y los números de pedido de tus paquetes. Consulta <a href="delete.html">Cómo borrar tus datos</a>.</li>
+<li><strong>Estadísticas de uso:</strong> desactívalas en <strong>Yo → Configuración → Enviar estadísticas de uso anónimas</strong>.</li>
+<li><strong>Desinstalar:</strong> al desinstalar la app se eliminan todos sus datos de tu teléfono.</li>
+<li><strong>Tus derechos:</strong> según dónde vivas (por ejemplo, el RGPD en el EEE/Reino Unido, la LFPDPPP en México o la LGPD en Brasil), puedes tener derecho a acceder, rectificar, borrar, oponerte o limitar el tratamiento de tus datos, y a presentar una queja ante tu autoridad de protección de datos.</li>
+<li>Para ejercer estos derechos, escribe a <a dir="ltr" href="mailto:hello.lingora@gmail.com">hello.lingora@gmail.com</a> con el asunto "Kati privacy".</li>
+</ul>
+<h2>9. Menores</h2>
+<ul>
+<li>Kati no está dirigida a menores de 13 años, o de la edad mínima de tu país.</li>
+<li>No recopilamos datos de menores a sabiendas. Si crees que un menor usó Foto de perfil con IA, contáctanos y borraremos los datos relacionados.</li>
+</ul>
+<h2>10. Seguridad</h2>
+<ul>
+<li><strong>En tránsito:</strong> los datos se cifran con HTTPS.</li>
+<li><strong>En el servidor:</strong> el acceso es limitado y las claves se guardan en Google Secret Manager.</li>
+<li>Ningún método es 100 % seguro, pero mantenemos al mínimo los datos que conservamos.</li>
+</ul>
+<h2>11. Cambios</h2>
+<p>Si cambiamos esta política, actualizaremos la fecha de entrada en vigor y, si el cambio es importante, te avisaremos en la app.</p>
+<h2>12. Contacto</h2>
+<p>Nakarin Kachatan (Lingora Lab) · Tailandia · <a dir="ltr" href="mailto:hello.lingora@gmail.com">hello.lingora@gmail.com</a></p>
+</body></html>

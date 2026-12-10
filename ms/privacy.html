@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ms" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dasar Privasi Kati</title><style>body{font-family:system-ui,-apple-system,'Segoe UI','Noto Sans','Noto Sans Thai','Noto Sans Arabic',sans-serif;max-width:760px;margin:0 auto;padding:24px 18px 64px;line-height:1.65;color:#222}h1{font-size:1.6em}h2{font-size:1.25em;margin-top:1.6em}h3{font-size:1.05em}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ddd;padding:6px 8px;text-align:start;vertical-align:top}nav{font-size:.9em;margin-bottom:18px}nav a{margin-inline-end:10px}code{background:#f4f4f4;padding:0 3px;border-radius:3px}a{color:#c2185b}</style></head><body><nav><a href="../en/privacy.html" lang="en">English</a> <a href="../th/privacy.html" lang="th">ไทย</a> <a href="../id/privacy.html" lang="id">Bahasa Indonesia</a> <a href="../vi/privacy.html" lang="vi">Tiếng Việt</a> <a href="../ms/privacy.html" lang="ms">Bahasa Melayu</a> <a href="../ar/privacy.html" lang="ar">العربية</a> <a href="../es/privacy.html" lang="es">Español</a> <a href="../pt-BR/privacy.html" lang="pt-BR">Português (Brasil)</a></nav>
+<h1>Dasar Privasi Kati</h1>
+<p><strong>Tarikh berkuat kuasa:</strong> 10 December 2026</p>
+<p><strong>Aplikasi:</strong> Kati: Photo Editor &amp; ID Photo (Android, pakej <code dir="ltr">com.mopu.app</code>)</p>
+<p><strong>Penyedia:</strong> Nakarin Kachatan (Lingora Lab), Thailand ("kami")</p>
+<p><strong>Hubungi:</strong> <a dir="ltr" href="mailto:hello.lingora@gmail.com">hello.lingora@gmail.com</a></p>
+<p>Kati ialah aplikasi suntingan foto. Kebanyakan ciri berjalan sepenuhnya pada telefon anda. Dasar ini menerangkan data yang keluar dari telefon anda, sebabnya, dan cara anda memadamnya.</p>
+<h2>1. Ringkasan</h2>
+<ul>
+<li><strong>Suntingan pada peranti:</strong> suntingan, alat kecantikan, gaya wajah, bentuk badan, buang latar, foto pasport, penapis dan kolaj berjalan pada telefon anda. Foto ini <strong>tidak dimuat naik</strong>.</li>
+<li><strong>Foto profil AI:</strong> hanya apabila anda menggunakan <strong>Foto profil AI</strong>, satu foto yang anda pilih dihantar ke pelayan kami dan penyedia AI kami (OpenAI, atau fal sebagai sandaran apabila OpenAI tidak tersedia atau sibuk) untuk menghasilkan keputusan. Foto dipadam selepas diproses.</li>
+<li><strong>Tiada akaun:</strong> kami tidak meminta nama, e-mel atau nombor telefon. Aplikasi menggunakan ID tanpa nama yang dicipta semasa pemasangan.</li>
+<li><strong>Pembayaran:</strong> Google Play mengendalikan semua pembayaran. Kami tidak pernah melihat butiran kad anda.</li>
+<li><strong>Statistik penggunaan:</strong> kiraan tanpa nama tentang alat yang digunakan, untuk menambah baik aplikasi. Anda boleh mematikannya dalam Tetapan.</li>
+<li><strong>Padam bila-bila masa:</strong> di <strong>Saya → Tetapan → Padam data saya</strong>.</li>
+</ul>
+<h2>2. Akses foto dan kebenaran</h2>
+<ul>
+<li>Kati menggunakan pemilih foto Android. Aplikasi hanya melihat <strong>foto yang anda pilih</strong>, bukan seluruh galeri.</li>
+<li><strong>Kamera:</strong> digunakan hanya apabila anda membuka kamera dalam Kati.</li>
+<li><strong>Menyimpan:</strong> foto yang disimpan masuk ke <code dir="ltr">Pictures/Kati</code>, dan PDF foto pasport masuk ke <code dir="ltr">Documents/Kati</code>.</li>
+<li>Kati tidak meminta kebenaran untuk membaca semua foto atau fail anda.</li>
+</ul>
+<h2>3. Data yang kami proses</h2>
+<h3>3.1 Foto untuk Foto profil AI</h3>
+<ul>
+<li><strong>Apa yang dihantar:</strong> satu foto yang anda pilih untuk sesuatu gaya Foto profil AI.</li>
+<li><strong>Ke mana:</strong> pelayan kami di Google Cloud di Bangkok, Thailand, kemudian ke OpenAI (penyedia imej AI utama kami) untuk menghasilkan keputusan. Apabila OpenAI tidak tersedia atau sibuk, foto yang sama dihantar ke fal (fal.ai, penyedia sandaran kami yang menjalankan model imej FLUX).</li>
+<li><strong>Berapa lama disimpan:</strong> kami memadam foto dan keputusan dari pelayan kami sejurus selepas diproses. Kami tidak menggunakan foto anda untuk melatih model. OpenAI memproses imej di bawah dasar data API mereka dan mungkin menyimpan data API untuk tempoh terhad bagi memantau penyalahgunaan sebelum memadamnya. Jika fal digunakan, kami meminta fal supaya tidak menyimpan permintaan dan memadam fail keputusan dalam masa 10 minit; fal memproses imej di bawah <a href="https://fal.ai/privacy">dasar privasinya</a> dan mungkin menyimpan sebahagian log perkhidmatan.</li>
+<li><strong>Melaporkan keputusan:</strong> jika anda mengetik "Laporkan hasil ini", kami hanya menerima gaya, sebab yang anda pilih dan nombor permintaan. Tidak sekali-kali foto.</li>
+<li><strong>Asas undang-undang (EEA/UK):</strong> melaksanakan perkhidmatan yang anda minta.</li>
+</ul>
+<h3>3.2 ID aplikasi tanpa nama dan foto AI</h3>
+<ul>
+<li>Kami menggunakan Firebase Anonymous Authentication untuk mencipta ID rawak bagi pemasangan anda.</li>
+<li>Pelayan kami menyimpan ID ini bersama baki foto AI dan senarai sejarah Foto profil AI anda (nama gaya dan tarikh, bukan foto).</li>
+<li>Ini membolehkan foto AI anda kekal selepas aplikasi dibuka semula. ID ini tidak dikaitkan dengan nama atau akaun Google anda.</li>
+</ul>
+<h3>3.3 Pembelian (Kati Premium)</h3>
+<ul>
+<li>Google Play memproses pembelian.</li>
+<li>Untuk memberi foto AI Premium, pelayan kami menerima token pembelian dan ID produk daripada aplikasi dan menyemaknya dengan Google Play.</li>
+<li>Kami menyimpan status langganan, pelan dan tarikh pembaharuan bersama ID tanpa nama anda.</li>
+<li>Kami tidak menerima butiran pembayaran anda.</li>
+<li><strong>Pek foto AI:</strong> pembelian sekali melalui Google Play (bukan langganan, tiada pembaharuan automatik). Pelayan kami menerima token pembelian dan ID produk, menyemaknya dengan Google Play dan menambah foto pada ID tanpa nama anda. Foto pek tidak luput. Supaya anda boleh memulihkan pek selepas memadam aplikasi atau menukar telefon, pelayan kami juga menyimpan nombor pesanan Google Play bagi setiap pek bersama ID tanpa nama anda.</li>
+</ul>
+<h3>3.4 Integriti aplikasi dan tetapan</h3>
+<ul>
+<li><strong>Integriti aplikasi:</strong> kami menggunakan Firebase App Check untuk mengesahkan permintaan datang daripada aplikasi sebenar. Ini membantu mencegah penyalahgunaan foto AI.</li>
+<li><strong>Tetapan jauh:</strong> kami menggunakan Firebase Remote Config untuk menghidupkan atau mematikan ciri. Ini memuat turun tetapan ke telefon anda dan tidak memuat naik data peribadi anda.</li>
+</ul>
+<h3>3.5 Rekod pencegahan penyalahgunaan</h3>
+<ul>
+<li>Untuk mencegah penyalahgunaan Foto profil AI dan pemulihan pek atau bayaran balik berulang kali, pelayan kami menyimpan pembilang kecil yang dikaitkan dengan ID tanpa nama anda dan semakan integriti peranti.</li>
+<li>Pembilang ini kekal walaupun anda menggunakan "Padam data saya". Tanpanya, seseorang boleh menetapkan semula aplikasi berulang kali untuk mengelak had ini.</li>
+<li>Pembilang ini tidak mengandungi foto atau butiran peribadi.</li>
+</ul>
+<h3>3.6 Statistik penggunaan (Firebase Analytics)</h3>
+<ul>
+<li><strong>Yang kami kumpul:</strong> peristiwa tanpa nama seperti membuka aplikasi, membuka atau menggunakan alat (namanya sahaja), menyimpan (bilangan alat yang digunakan), membuka halaman Premium atau helaian pek (dari skrin mana) dan pembelian yang selesai (ID produk sahaja).</li>
+<li><strong>Tidak sekali-kali dikumpul:</strong> foto anda, teks yang anda taip, nama fail atau lokasi anda. Tiada ID pengiklanan, tiada Google Signals dan tiada ID pengguna yang dikaitkan dengan anda.</li>
+<li><strong>Sebab:</strong> untuk mengetahui alat yang digunakan dan bahagian aplikasi yang boleh ditambah baik. Asas undang-undang (EEA/UK): persetujuan anda. Di tempat lain: kepentingan sah kami untuk menambah baik aplikasi.</li>
+<li><strong>EEA, UK dan Switzerland:</strong> tiada apa-apa dikumpul melainkan anda bersetuju dalam borang persetujuan Google.</li>
+<li><strong>Matikan:</strong> <strong>Saya → Tetapan → Hantar statistik penggunaan tanpa nama</strong>. Penghantaran berhenti serta-merta. "Padam data saya" juga menetapkan semula ID statistik.</li>
+<li><strong>Disimpan:</strong> 2 bulan dalam Google Analytics, kemudian dipadam.</li>
+</ul>
+<h2>4. Apa yang kami tidak lakukan</h2>
+<ul>
+<li>Kami tidak menjual data peribadi anda.</li>
+<li>Kami tidak memuat naik galeri anda atau mana-mana foto yang anda tidak pilih untuk Foto profil AI.</li>
+<li>Kami tidak menggunakan foto anda untuk melatih model AI.</li>
+<li>Kami tidak menggunakan data wajah untuk mengenal pasti anda. Titik wajah yang digunakan alat kecantikan dikira pada telefon anda dan tidak disimpan atau dihantar.</li>
+<li>Kami tidak menggunakan ID pengiklanan, dan Kati tidak memaparkan iklan.</li>
+</ul>
+<h2>5. Perkongsian</h2>
+<ul>
+<li><strong>Penyedia perkhidmatan</strong> yang membantu menjalankan aplikasi: Google (Firebase, Cloud Run, Google Play), OpenAI (penghasilan imej Foto profil AI) dan fal (penghasilan imej AI sandaran, apabila OpenAI tidak tersedia atau sibuk).</li>
+<li><strong>Sebab undang-undang:</strong> kami mungkin berkongsi data jika dikehendaki oleh undang-undang.</li>
+<li><strong>Perkongsian pilihan anda:</strong> apabila anda berkongsi foto atau klip sebelum/selepas ke aplikasi lain, seperti TikTok, Instagram, Facebook atau X, dasar privasi aplikasi itu terpakai.</li>
+</ul>
+<h2>6. Pemindahan antarabangsa</h2>
+<ul>
+<li>Pelayan kami berada di Thailand. Google, OpenAI dan fal mungkin memproses data di negara lain, termasuk Amerika Syarikat.</li>
+<li>Jika dikehendaki, pemindahan ini dilindungi oleh klausa kontrak standard penyedia.</li>
+</ul>
+<h2>7. Tempoh simpanan</h2>
+<table><thead><tr><th>Data</th><th>Berapa lama disimpan</th></tr></thead><tbody><tr><td>Foto dan keputusan Foto profil AI</td><td>Dipadam sejurus selepas diproses di pelayan kami</td></tr><tr><td>Senarai sejarah Foto profil AI</td><td>Sehingga anda memadamnya atau menggunakan "Padam data saya"</td></tr><tr><td>Foto AI Premium dan status langganan</td><td>Selagi aplikasi dipasang; foto AI Premium kembali apabila anda memulihkan pembelian</td></tr><tr><td>Pek foto AI: baki foto dan nombor pesanan Google Play</td><td>Selagi masih ada foto pek, ditambah 24 bulan, supaya boleh dipulihkan</td></tr><tr><td>Laporan keputusan (gaya, sebab, nombor permintaan)</td><td>Sehingga 24 bulan</td></tr><tr><td>Pembilang pencegahan penyalahgunaan</td><td>Sehingga 24 bulan</td></tr><tr><td>Statistik penggunaan</td><td>2 bulan (Google Analytics), kemudian dipadam</td></tr><tr><td>Data pada telefon anda</td><td>Sehingga anda memadamnya atau menyahpasang aplikasi</td></tr></tbody></table>
+<h2>8. Pilihan dan hak anda</h2>
+<ul>
+<li><strong>Padam:</strong> dalam aplikasi, pergi ke <strong>Saya → Tetapan → Padam data saya</strong>. Ini membuang kegemaran, tetapan dan sejarah Foto profil AI pada telefon anda dan pada pelayan kami, serta menetapkan semula ID statistik. Foto yang disimpan, langganan Premium, baki foto AI dan nombor pesanan pek dikekalkan. Lihat <a href="delete.html">Cara memadam data anda</a>.</li>
+<li><strong>Statistik penggunaan:</strong> matikan di <strong>Saya → Tetapan → Hantar statistik penggunaan tanpa nama</strong>.</li>
+<li><strong>Nyahpasang:</strong> menyahpasang aplikasi membuang semua data aplikasi pada telefon anda.</li>
+<li><strong>Hak anda:</strong> bergantung pada tempat anda tinggal (contohnya GDPR di EEA/UK, PDPA di Malaysia atau Thailand, UU PDP di Indonesia, LGPD di Brazil atau PDPD Vietnam), anda mungkin berhak mengakses, membetulkan, memadam, membantah atau mengehadkan pemprosesan data anda, dan membuat aduan kepada pihak berkuasa perlindungan data.</li>
+<li>Untuk menggunakan hak ini, e-mel <a dir="ltr" href="mailto:hello.lingora@gmail.com">hello.lingora@gmail.com</a> dengan subjek "Kati privacy".</li>
+</ul>
+<h2>9. Kanak-kanak</h2>
+<ul>
+<li>Kati tidak ditujukan kepada kanak-kanak bawah 13 tahun, atau bawah umur minimum di negara anda.</li>
+<li>Kami tidak sengaja mengumpul data kanak-kanak. Jika anda percaya seorang kanak-kanak telah menggunakan Foto profil AI, hubungi kami dan kami akan memadam data berkaitan.</li>
+</ul>
+<h2>10. Keselamatan</h2>
+<ul>
+<li><strong>Semasa dihantar:</strong> data disulitkan dengan HTTPS.</li>
+<li><strong>Di pelayan:</strong> akses dihadkan, dan kunci disimpan dalam Google Secret Manager.</li>
+<li>Tiada kaedah yang 100% selamat, tetapi kami menyimpan data seminimum mungkin.</li>
+</ul>
+<h2>11. Perubahan</h2>
+<p>Jika kami menukar dasar ini, kami akan mengemas kini tarikh berkuat kuasa dan, bagi perubahan penting, memberitahu anda dalam aplikasi.</p>
+<h2>12. Hubungi</h2>
+<p>Nakarin Kachatan (Lingora Lab) · Thailand · <a dir="ltr" href="mailto:hello.lingora@gmail.com">hello.lingora@gmail.com</a></p>
+</body></html>
