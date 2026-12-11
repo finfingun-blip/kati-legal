@@ -166,7 +166,7 @@ Kami boleh menggantung ciri AI bagi pemasangan yang melanggar peraturan ini. And
 - **Perubahan:** kami mungkin menukar ciri atau harga Premium pada masa hadapan. Perubahan harga akan mengikut peraturan Google Play untuk memaklumkan pelanggan.
 
 ## 6. Versi percuma
-- Versi percuma mungkin menambah tera air Kati pada foto yang disimpan.
+- Versi percuma mungkin menambah logo Kati pada foto yang disimpan.
 - Sesetengah alat membenarkan anda mencuba ciri Premium sebelum menyimpan. Menyimpannya memerlukan Premium.
 
 ## 7. Aplikasi kami

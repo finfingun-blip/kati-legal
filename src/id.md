@@ -166,7 +166,7 @@ Kami dapat menangguhkan fitur AI untuk pemasangan yang melanggar aturan ini. And
 - **Perubahan:** kami dapat mengubah fitur atau harga Premium di masa depan. Perubahan harga akan mengikuti aturan Google Play dalam memberi tahu pelanggan.
 
 ## 6. Versi gratis
-- Versi gratis dapat menambahkan watermark Kati pada foto yang disimpan.
+- Versi gratis dapat menambahkan logo Kati pada foto yang disimpan.
 - Beberapa alat memungkinkan Anda mencoba fitur Premium sebelum menyimpan. Menyimpannya memerlukan Premium.
 
 ## 7. Aplikasi kami

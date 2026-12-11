@@ -166,7 +166,7 @@ Podemos suspender las funciones de IA de una instalación que incumpla estas reg
 - **Cambios:** podemos cambiar las funciones o precios de Premium en el futuro. Los cambios de precio seguirán las reglas de aviso a suscriptores de Google Play.
 
 ## 6. Versión gratis
-- La versión gratis puede añadir una marca de agua de Kati a las fotos guardadas.
+- La versión gratis puede añadir un logo de Kati a las fotos guardadas.
 - Algunas herramientas te dejan probar funciones Premium antes de guardar. Para guardarlas necesitas Premium.
 
 ## 7. Nuestra app

@@ -166,7 +166,7 @@ Chúng tôi có thể tạm ngừng tính năng AI cho lượt cài đặt vi ph
 - **Thay đổi:** chúng tôi có thể thay đổi tính năng hoặc giá Premium trong tương lai. Thay đổi giá sẽ tuân theo quy định thông báo của Google Play.
 
 ## 6. Phiên bản miễn phí
-- Phiên bản miễn phí có thể thêm hình mờ Kati vào ảnh đã lưu.
+- Phiên bản miễn phí có thể thêm logo Kati vào ảnh đã lưu.
 - Một số công cụ cho phép bạn thử tính năng Premium trước khi lưu. Muốn lưu cần có Premium.
 
 ## 7. Ứng dụng của chúng tôi

@@ -166,7 +166,7 @@ Podemos suspender os recursos de IA de uma instalação que descumpra estas regr
 - **Mudanças:** podemos mudar recursos ou preços do Premium no futuro. Mudanças de preço seguirão as regras de aviso a assinantes do Google Play.
 
 ## 6. Versão grátis
-- A versão grátis pode adicionar uma marca d'água do Kati às fotos salvas.
+- A versão grátis pode adicionar um logo da Kati às fotos salvas.
 - Algumas ferramentas deixam você testar recursos Premium antes de salvar. Para salvar é preciso ter Premium.
 
 ## 7. Nosso app

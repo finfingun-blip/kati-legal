@@ -166,7 +166,7 @@ We may suspend AI features for an installation that breaks these rules. You can 
 - **Changes:** we may change Premium features or prices in the future. Price changes will follow Google Play's rules for telling subscribers.
 
 ## 6. Free version
-- The free version may add a Kati watermark to saved photos.
+- The free version may add a small Kati logo to saved photos.
 - Some tools let you try Premium features before saving. Saving them requires Premium.
 
 ## 7. Our app
