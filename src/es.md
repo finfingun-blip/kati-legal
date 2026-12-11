@@ -14,6 +14,7 @@ Kati es un editor de fotos. La mayoría de las funciones se ejecutan por complet
 - **Sin cuenta:** no pedimos tu nombre, correo ni número de teléfono. La app usa un ID anónimo creado al instalarla.
 - **Pagos:** Google Play gestiona todos los pagos. Nunca vemos los datos de tu tarjeta.
 - **Estadísticas de uso:** conteos anónimos de qué herramientas se usan, para mejorar la app. Puedes desactivarlas en Configuración.
+- **Informes de fallos:** si la app se cierra inesperadamente, un informe técnico sin fotos ni datos personales nos ayuda a corregirlo. Usa el mismo interruptor que las estadísticas de uso.
 - **Elimina cuando quieras:** en **Yo → Configuración → Eliminar mis datos**.
 
 ## 2. Acceso a fotos y permisos
@@ -59,6 +60,13 @@ Kati es un editor de fotos. La mayoría de las funciones se ejecutan por complet
 - **Desactivar:** **Yo → Configuración → Enviar estadísticas de uso anónimas**. El envío se detiene al instante. "Eliminar mis datos" también restablece el ID de estadísticas.
 - **Conservación:** 2 meses en Google Analytics y luego se eliminan.
 
+### 3.7 Informes de fallos (Firebase Crashlytics)
+- **Qué recopilamos:** cuando la app se cierra inesperadamente o una herramienta falla: el modelo del teléfono, la versión de Android, la versión de la app, el lugar del código de la app donde ocurrió el problema y solo estos detalles: la herramienta abierta, el tamaño de la foto en píxeles (por ejemplo, 4000×3000), la memoria total del teléfono y si se usó la GPU o la CPU. Crashlytics también agrega un ID de instalación aleatorio que no está vinculado a tu nombre ni a tu cuenta.
+- **Nunca se recopila:** tus fotos, el texto que escribes, nombres ni rutas de archivos ni tu ubicación. Sin ID de usuario.
+- **Por qué:** para encontrar y corregir los fallos. Base legal (EEE/Reino Unido): tu consentimiento. En otros lugares: nuestro interés legítimo en que la app funcione bien.
+- **El mismo interruptor que las estadísticas de uso:** desactivar **Enviar estadísticas de uso anónimas** también detiene los informes de fallos y borra los que aún no se enviaron. En el EEE, Reino Unido y Suiza no se envía nada a menos que aceptes en el formulario de consentimiento de Google.
+- **Conservación:** 90 días en Firebase Crashlytics y luego se eliminan.
+
 ## 4. Lo que no hacemos
 - No vendemos tus datos personales.
 - No subimos tu galería ni ninguna foto que no hayas elegido para Foto de perfil con IA.
@@ -68,6 +76,7 @@ Kati es un editor de fotos. La mayoría de las funciones se ejecutan por complet
 
 ## 5. Compartir datos
 - **Proveedores de servicios** que ayudan a operar la app: Google (Firebase, Cloud Run, Google Play), OpenAI (creación de imágenes de la Foto de perfil con IA) y fal (creación de imágenes con IA de respaldo, cuando OpenAI no está disponible o está saturado).
+- **Informes de fallos:** los procesa para nosotros Google (Firebase Crashlytics).
 - **Motivos legales:** podemos compartir datos si la ley lo exige.
 - **Lo que tú decides compartir:** cuando compartes una foto o un clip de antes/después en otra app, como TikTok, Instagram, Facebook o X, se aplica la política de privacidad de esa app.
 
@@ -85,11 +94,13 @@ Kati es un editor de fotos. La mayoría de las funciones se ejecutan por complet
 | Reportes de resultados (estilo, motivo, número de solicitud) | Hasta 24 meses |
 | Contador contra abusos | Hasta 24 meses |
 | Estadísticas de uso | 2 meses (Google Analytics) y luego se eliminan |
+| Informes de fallos | 90 días (Firebase Crashlytics) y luego se eliminan |
 | Datos en tu teléfono | Hasta que los borres o desinstales la app |
 
 ## 8. Tus opciones y derechos
 - **Borrar:** en la app, ve a **Yo → Configuración → Eliminar mis datos**. Esto elimina favoritos, ajustes e historial de la Foto de perfil con IA en tu teléfono y en nuestro servidor, y restablece el ID de estadísticas. Se conservan tus fotos guardadas, tu suscripción Premium, tus fotos con IA restantes y los números de pedido de tus paquetes. Consulta [Cómo borrar tus datos](delete.html).
 - **Estadísticas de uso:** desactívalas en **Yo → Configuración → Enviar estadísticas de uso anónimas**.
+- **Informes de fallos:** se desactivan con el mismo interruptor. "Eliminar mis datos" también borra los informes de fallos que aún no se enviaron.
 - **Desinstalar:** al desinstalar la app se eliminan todos sus datos de tu teléfono.
 - **Tus derechos:** según dónde vivas (por ejemplo, el RGPD en el EEE/Reino Unido, la LFPDPPP en México o la LGPD en Brasil), puedes tener derecho a acceder, rectificar, borrar, oponerte o limitar el tratamiento de tus datos, y a presentar una queja ante tu autoridad de protección de datos.
 - Para ejercer estos derechos, escribe a {EMAIL} con el asunto "Kati privacy".
@@ -205,6 +216,7 @@ Nakarin Kachatan (Lingora Lab) · Tailandia · {EMAIL}
 - Favoritos (filtros, looks, recetas) y todos los ajustes de tu teléfono.
 - Tu historial de la Foto de perfil con IA, en tu teléfono y en nuestro servidor.
 - El ID anónimo de estadísticas de uso (se crea uno nuevo).
+- Los informes de fallos en tu teléfono que aún no se enviaron.
 
 ## Qué se conserva
 - Las fotos que guardaste en tu teléfono (bórralas desde la galería).

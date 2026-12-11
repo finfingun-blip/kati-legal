@@ -14,6 +14,7 @@ Kati is a photo editor. Most features work entirely on your phone. This policy e
 - **No account:** we do not ask for your name, email or phone number. The app uses an anonymous ID created on install.
 - **Payments:** Google Play handles all payments. We never see your card details.
 - **Usage statistics:** anonymous counts of which tools are used, to improve the app. You can turn this off in Settings.
+- **Crash reports:** if the app crashes, a technical report with no photos or personal details helps us fix it. It follows the same switch as usage statistics.
 - **Delete anytime:** in **Me → Settings → Delete my data**.
 
 ## 2. Photo access and permissions
@@ -59,6 +60,13 @@ Kati is a photo editor. Most features work entirely on your phone. This policy e
 - **Turn it off:** **Me → Settings → Send anonymous usage statistics**. Sending stops at once. "Delete my data" also resets the statistics ID.
 - **Kept:** 2 months in Google Analytics, then deleted.
 
+### 3.7 Crash reports (Firebase Crashlytics)
+- **What we collect:** when the app crashes or a tool fails: the phone model, Android version, app version, where in the app's code the problem happened, and only these details: the tool that was open, the photo's size in pixels (for example 4000×3000), the phone's total memory and whether the GPU or CPU was used. Crashlytics also adds a random installation ID that is not linked to your name or account.
+- **Never collected:** your photos, text you type, file names, file paths or your location. No user ID.
+- **Why:** to find and fix crashes. Legal basis (EEA/UK): your consent. Elsewhere: our legitimate interest in an app that works.
+- **Same switch as usage statistics:** turning off **Send anonymous usage statistics** also stops crash reports and deletes reports not yet sent. In the EEA, UK and Switzerland nothing is sent unless you agree in Google's consent form.
+- **Kept:** 90 days in Firebase Crashlytics, then deleted.
+
 ## 4. What we do not do
 - We do not sell your personal data.
 - We do not upload your gallery or any photo you did not choose for AI profile photo.
@@ -68,6 +76,7 @@ Kati is a photo editor. Most features work entirely on your phone. This policy e
 
 ## 5. Sharing
 - **Service providers** who help run the app: Google (Firebase, Cloud Run, Google Play), OpenAI (AI profile photo image creation) and fal (backup AI image creation, when OpenAI is unavailable or busy).
+- **Crash reports** are processed for us by Google (Firebase Crashlytics).
 - **Legal reasons:** we may share data if the law requires it.
 - **Sharing you choose:** when you share a photo or a before/after clip to another app, such as TikTok, Instagram, Facebook or X, that app's own privacy policy applies.
 
@@ -85,11 +94,13 @@ Kati is a photo editor. Most features work entirely on your phone. This policy e
 | Result reports (style, reason, request number) | Up to 24 months |
 | Abuse-prevention counter | Up to 24 months |
 | Usage statistics | 2 months (Google Analytics), then deleted |
+| Crash reports | 90 days (Firebase Crashlytics), then deleted |
 | Data on your phone | Until you delete it or uninstall the app |
 
 ## 8. Your choices and rights
 - **Delete:** in the app, go to **Me → Settings → Delete my data**. This removes favourites, settings and AI profile photo history on your phone and on our server, and resets the usage-statistics ID. Your saved photos, Premium subscription, remaining AI photos and pack order numbers are kept. See [How to delete your data](delete.html).
 - **Usage statistics:** turn them off in **Me → Settings → Send anonymous usage statistics**.
+- **Crash reports:** the same switch turns them off. "Delete my data" also deletes crash reports not yet sent.
 - **Uninstall:** uninstalling removes all app data on your phone.
 - **Your rights:** depending on where you live (for example GDPR in the EEA/UK, PDPA in Thailand, Indonesia or Malaysia, LGPD in Brazil or Vietnam's PDPD), you may have the right to access, correct, delete, object to or restrict processing of your data, and to complain to your data-protection authority.
 - To use these rights, email {EMAIL} with the subject "Kati privacy".
@@ -205,6 +216,7 @@ Nakarin Kachatan (Lingora Lab) · Thailand · {EMAIL}
 - Favourites (filters, looks, recipes) and all settings on your phone.
 - Your AI profile photo history, on your phone and on our server.
 - The anonymous usage-statistics ID (a new one is made).
+- Crash reports on your phone that have not been sent yet.
 
 ## What is kept
 - Photos you saved to your phone (delete them in your gallery).

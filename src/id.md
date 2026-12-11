@@ -14,6 +14,7 @@ Kati adalah aplikasi edit foto. Sebagian besar fitur berjalan sepenuhnya di pons
 - **Tanpa akun:** kami tidak meminta nama, email, atau nomor telepon. Aplikasi memakai ID anonim yang dibuat saat dipasang.
 - **Pembayaran:** semua pembayaran ditangani Google Play. Kami tidak pernah melihat data kartu Anda.
 - **Statistik penggunaan:** hitungan anonim alat mana yang dipakai, untuk memperbaiki aplikasi. Anda bisa mematikannya di Pengaturan.
+- **Laporan crash:** jika aplikasi crash, laporan teknis tanpa foto atau data pribadi membantu kami memperbaikinya. Mengikuti sakelar yang sama dengan statistik penggunaan.
 - **Hapus kapan saja:** di **Saya → Pengaturan → Hapus data saya**.
 
 ## 2. Akses foto dan izin
@@ -59,6 +60,13 @@ Kati adalah aplikasi edit foto. Sebagian besar fitur berjalan sepenuhnya di pons
 - **Mematikan:** **Saya → Pengaturan → Kirim statistik penggunaan anonim**. Pengiriman langsung berhenti. "Hapus data saya" juga mengatur ulang ID statistik.
 - **Disimpan:** 2 bulan di Google Analytics, lalu dihapus.
 
+### 3.7 Laporan crash (Firebase Crashlytics)
+- **Yang kami kumpulkan:** saat aplikasi crash atau sebuah alat gagal: model ponsel, versi Android, versi aplikasi, letak masalah di kode aplikasi, dan hanya rincian berikut: alat yang sedang dibuka, ukuran foto dalam piksel (misalnya 4000×3000), total memori ponsel, dan apakah GPU atau CPU yang dipakai. Crashlytics juga menambahkan ID instalasi acak yang tidak terkait dengan nama atau akun Anda.
+- **Tidak pernah dikumpulkan:** foto Anda, teks yang Anda ketik, nama file, lokasi penyimpanan file, atau lokasi Anda. Tanpa ID pengguna.
+- **Alasannya:** untuk menemukan dan memperbaiki crash. Dasar hukum (EEA/Inggris): persetujuan Anda. Di tempat lain: kepentingan sah kami agar aplikasi berjalan dengan baik.
+- **Sakelar yang sama dengan statistik penggunaan:** mematikan **Kirim statistik penggunaan anonim** juga menghentikan laporan crash dan menghapus laporan yang belum terkirim. Di EEA, Inggris, dan Swiss, tidak ada yang dikirim kecuali Anda setuju di formulir persetujuan Google.
+- **Disimpan:** 90 hari di Firebase Crashlytics, lalu dihapus.
+
 ## 4. Yang tidak kami lakukan
 - Kami tidak menjual data pribadi Anda.
 - Kami tidak mengunggah galeri Anda atau foto apa pun yang tidak Anda pilih untuk Foto profil AI.
@@ -68,6 +76,7 @@ Kati adalah aplikasi edit foto. Sebagian besar fitur berjalan sepenuhnya di pons
 
 ## 5. Berbagi data
 - **Penyedia layanan** yang membantu menjalankan aplikasi: Google (Firebase, Cloud Run, Google Play), OpenAI (pembuatan gambar Foto profil AI), dan fal (pembuatan gambar AI cadangan, saat OpenAI tidak tersedia atau sedang sibuk).
+- **Laporan crash** diproses untuk kami oleh Google (Firebase Crashlytics).
 - **Alasan hukum:** kami dapat membagikan data jika diwajibkan hukum.
 - **Berbagi atas pilihan Anda:** saat Anda membagikan foto atau klip sebelum/sesudah ke aplikasi lain, seperti TikTok, Instagram, Facebook, atau X, kebijakan privasi aplikasi tersebut yang berlaku.
 
@@ -85,11 +94,13 @@ Kati adalah aplikasi edit foto. Sebagian besar fitur berjalan sepenuhnya di pons
 | Laporan hasil (gaya, alasan, nomor permintaan) | Hingga 24 bulan |
 | Penghitung pencegahan penyalahgunaan | Hingga 24 bulan |
 | Statistik penggunaan | 2 bulan (Google Analytics), lalu dihapus |
+| Laporan crash | 90 hari (Firebase Crashlytics), lalu dihapus |
 | Data di ponsel Anda | Sampai Anda menghapusnya atau mencopot aplikasi |
 
 ## 8. Pilihan dan hak Anda
 - **Hapus:** di aplikasi, buka **Saya → Pengaturan → Hapus data saya**. Ini menghapus favorit, pengaturan, dan riwayat Foto profil AI di ponsel Anda dan di server kami, serta mereset ID statistik. Foto tersimpan, langganan Premium, sisa foto AI, dan nomor pesanan paket tetap ada. Lihat [Cara menghapus data Anda](delete.html).
 - **Statistik penggunaan:** matikan di **Saya → Pengaturan → Kirim statistik penggunaan anonim**.
+- **Laporan crash:** dimatikan dengan sakelar yang sama. "Hapus data saya" juga menghapus laporan crash yang belum terkirim.
 - **Copot aplikasi:** mencopot aplikasi menghapus semua data aplikasi di ponsel Anda.
 - **Hak Anda:** tergantung tempat tinggal Anda (misalnya GDPR di EEA/Inggris, UU PDP di Indonesia, PDPA di Thailand atau Malaysia, LGPD di Brasil, atau PDPD Vietnam), Anda mungkin berhak mengakses, memperbaiki, menghapus, menolak, atau membatasi pemrosesan data Anda, serta mengadu ke otoritas perlindungan data.
 - Untuk memakai hak ini, kirim email ke {EMAIL} dengan subjek "Kati privacy".
@@ -205,6 +216,7 @@ Nakarin Kachatan (Lingora Lab) · Thailand · {EMAIL}
 - Favorit (filter, look, resep) dan semua pengaturan di ponsel Anda.
 - Riwayat Foto profil AI Anda, di ponsel dan di server kami.
 - ID statistik penggunaan anonim (dibuat ID baru).
+- Laporan crash di ponsel Anda yang belum terkirim.
 
 ## Yang tetap ada
 - Foto yang Anda simpan di ponsel (hapus lewat galeri).

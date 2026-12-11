@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="id" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kebijakan Privasi Kati</title><style>body{font-family:system-ui,-apple-system,'Segoe UI','Noto Sans','Noto Sans Thai','Noto Sans Arabic',sans-serif;max-width:760px;margin:0 auto;padding:24px 18px 64px;line-height:1.65;color:#222}h1{font-size:1.6em}h2{font-size:1.25em;margin-top:1.6em}h3{font-size:1.05em}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ddd;padding:6px 8px;text-align:start;vertical-align:top}nav{font-size:.9em;margin-bottom:18px}nav a{margin-inline-end:10px}code{background:#f4f4f4;padding:0 3px;border-radius:3px}a{color:#c2185b}</style></head><body><nav><a href="../en/privacy.html" lang="en">English</a> <a href="../th/privacy.html" lang="th">ไทย</a> <a href="../id/privacy.html" lang="id">Bahasa Indonesia</a> <a href="../vi/privacy.html" lang="vi">Tiếng Việt</a> <a href="../ms/privacy.html" lang="ms">Bahasa Melayu</a> <a href="../ar/privacy.html" lang="ar">العربية</a> <a href="../es/privacy.html" lang="es">Español</a> <a href="../pt-BR/privacy.html" lang="pt-BR">Português (Brasil)</a></nav>
 <h1>Kebijakan Privasi Kati</h1>
-<p><strong>Tanggal berlaku:</strong> 10 December 2026</p>
+<p><strong>Tanggal berlaku:</strong> 11 December 2026</p>
 <p><strong>Aplikasi:</strong> Kati: Photo Editor &amp; ID Photo (Android, paket <code dir="ltr">com.mopu.app</code>)</p>
 <p><strong>Penyedia:</strong> Nakarin Kachatan (Lingora Lab), Thailand ("kami")</p>
 <p><strong>Kontak:</strong> <a dir="ltr" href="mailto:hello.lingora@gmail.com">hello.lingora@gmail.com</a></p>
@@ -13,6 +13,7 @@
 <li><strong>Tanpa akun:</strong> kami tidak meminta nama, email, atau nomor telepon. Aplikasi memakai ID anonim yang dibuat saat dipasang.</li>
 <li><strong>Pembayaran:</strong> semua pembayaran ditangani Google Play. Kami tidak pernah melihat data kartu Anda.</li>
 <li><strong>Statistik penggunaan:</strong> hitungan anonim alat mana yang dipakai, untuk memperbaiki aplikasi. Anda bisa mematikannya di Pengaturan.</li>
+<li><strong>Laporan crash:</strong> jika aplikasi crash, laporan teknis tanpa foto atau data pribadi membantu kami memperbaikinya. Mengikuti sakelar yang sama dengan statistik penggunaan.</li>
 <li><strong>Hapus kapan saja:</strong> di <strong>Saya → Pengaturan → Hapus data saya</strong>.</li>
 </ul>
 <h2>2. Akses foto dan izin</h2>
@@ -65,6 +66,14 @@
 <li><strong>Mematikan:</strong> <strong>Saya → Pengaturan → Kirim statistik penggunaan anonim</strong>. Pengiriman langsung berhenti. "Hapus data saya" juga mengatur ulang ID statistik.</li>
 <li><strong>Disimpan:</strong> 2 bulan di Google Analytics, lalu dihapus.</li>
 </ul>
+<h3>3.7 Laporan crash (Firebase Crashlytics)</h3>
+<ul>
+<li><strong>Yang kami kumpulkan:</strong> saat aplikasi crash atau sebuah alat gagal: model ponsel, versi Android, versi aplikasi, letak masalah di kode aplikasi, dan hanya rincian berikut: alat yang sedang dibuka, ukuran foto dalam piksel (misalnya 4000×3000), total memori ponsel, dan apakah GPU atau CPU yang dipakai. Crashlytics juga menambahkan ID instalasi acak yang tidak terkait dengan nama atau akun Anda.</li>
+<li><strong>Tidak pernah dikumpulkan:</strong> foto Anda, teks yang Anda ketik, nama file, lokasi penyimpanan file, atau lokasi Anda. Tanpa ID pengguna.</li>
+<li><strong>Alasannya:</strong> untuk menemukan dan memperbaiki crash. Dasar hukum (EEA/Inggris): persetujuan Anda. Di tempat lain: kepentingan sah kami agar aplikasi berjalan dengan baik.</li>
+<li><strong>Sakelar yang sama dengan statistik penggunaan:</strong> mematikan <strong>Kirim statistik penggunaan anonim</strong> juga menghentikan laporan crash dan menghapus laporan yang belum terkirim. Di EEA, Inggris, dan Swiss, tidak ada yang dikirim kecuali Anda setuju di formulir persetujuan Google.</li>
+<li><strong>Disimpan:</strong> 90 hari di Firebase Crashlytics, lalu dihapus.</li>
+</ul>
 <h2>4. Yang tidak kami lakukan</h2>
 <ul>
 <li>Kami tidak menjual data pribadi Anda.</li>
@@ -76,6 +85,7 @@
 <h2>5. Berbagi data</h2>
 <ul>
 <li><strong>Penyedia layanan</strong> yang membantu menjalankan aplikasi: Google (Firebase, Cloud Run, Google Play), OpenAI (pembuatan gambar Foto profil AI), dan fal (pembuatan gambar AI cadangan, saat OpenAI tidak tersedia atau sedang sibuk).</li>
+<li><strong>Laporan crash</strong> diproses untuk kami oleh Google (Firebase Crashlytics).</li>
 <li><strong>Alasan hukum:</strong> kami dapat membagikan data jika diwajibkan hukum.</li>
 <li><strong>Berbagi atas pilihan Anda:</strong> saat Anda membagikan foto atau klip sebelum/sesudah ke aplikasi lain, seperti TikTok, Instagram, Facebook, atau X, kebijakan privasi aplikasi tersebut yang berlaku.</li>
 </ul>
@@ -85,11 +95,12 @@
 <li>Bila diwajibkan, transfer ini dilindungi klausul kontrak standar dari penyedia tersebut.</li>
 </ul>
 <h2>7. Masa simpan</h2>
-<table><thead><tr><th>Data</th><th>Berapa lama kami simpan</th></tr></thead><tbody><tr><td>Foto dan hasil Foto profil AI</td><td>Dihapus segera setelah diproses di server kami</td></tr><tr><td>Daftar riwayat Foto profil AI</td><td>Sampai Anda menghapusnya atau memakai "Hapus data saya"</td></tr><tr><td>Foto AI Premium dan status langganan</td><td>Selama aplikasi terpasang; foto AI Premium kembali saat Anda memulihkan pembelian</td></tr><tr><td>Paket foto AI: sisa foto dan nomor pesanan Google Play</td><td>Selama masih ada foto paket, ditambah 24 bulan, agar dapat dipulihkan</td></tr><tr><td>Laporan hasil (gaya, alasan, nomor permintaan)</td><td>Hingga 24 bulan</td></tr><tr><td>Penghitung pencegahan penyalahgunaan</td><td>Hingga 24 bulan</td></tr><tr><td>Statistik penggunaan</td><td>2 bulan (Google Analytics), lalu dihapus</td></tr><tr><td>Data di ponsel Anda</td><td>Sampai Anda menghapusnya atau mencopot aplikasi</td></tr></tbody></table>
+<table><thead><tr><th>Data</th><th>Berapa lama kami simpan</th></tr></thead><tbody><tr><td>Foto dan hasil Foto profil AI</td><td>Dihapus segera setelah diproses di server kami</td></tr><tr><td>Daftar riwayat Foto profil AI</td><td>Sampai Anda menghapusnya atau memakai "Hapus data saya"</td></tr><tr><td>Foto AI Premium dan status langganan</td><td>Selama aplikasi terpasang; foto AI Premium kembali saat Anda memulihkan pembelian</td></tr><tr><td>Paket foto AI: sisa foto dan nomor pesanan Google Play</td><td>Selama masih ada foto paket, ditambah 24 bulan, agar dapat dipulihkan</td></tr><tr><td>Laporan hasil (gaya, alasan, nomor permintaan)</td><td>Hingga 24 bulan</td></tr><tr><td>Penghitung pencegahan penyalahgunaan</td><td>Hingga 24 bulan</td></tr><tr><td>Statistik penggunaan</td><td>2 bulan (Google Analytics), lalu dihapus</td></tr><tr><td>Laporan crash</td><td>90 hari (Firebase Crashlytics), lalu dihapus</td></tr><tr><td>Data di ponsel Anda</td><td>Sampai Anda menghapusnya atau mencopot aplikasi</td></tr></tbody></table>
 <h2>8. Pilihan dan hak Anda</h2>
 <ul>
 <li><strong>Hapus:</strong> di aplikasi, buka <strong>Saya → Pengaturan → Hapus data saya</strong>. Ini menghapus favorit, pengaturan, dan riwayat Foto profil AI di ponsel Anda dan di server kami, serta mereset ID statistik. Foto tersimpan, langganan Premium, sisa foto AI, dan nomor pesanan paket tetap ada. Lihat <a href="delete.html">Cara menghapus data Anda</a>.</li>
 <li><strong>Statistik penggunaan:</strong> matikan di <strong>Saya → Pengaturan → Kirim statistik penggunaan anonim</strong>.</li>
+<li><strong>Laporan crash:</strong> dimatikan dengan sakelar yang sama. "Hapus data saya" juga menghapus laporan crash yang belum terkirim.</li>
 <li><strong>Copot aplikasi:</strong> mencopot aplikasi menghapus semua data aplikasi di ponsel Anda.</li>
 <li><strong>Hak Anda:</strong> tergantung tempat tinggal Anda (misalnya GDPR di EEA/Inggris, UU PDP di Indonesia, PDPA di Thailand atau Malaysia, LGPD di Brasil, atau PDPD Vietnam), Anda mungkin berhak mengakses, memperbaiki, menghapus, menolak, atau membatasi pemrosesan data Anda, serta mengadu ke otoritas perlindungan data.</li>
 <li>Untuk memakai hak ini, kirim email ke <a dir="ltr" href="mailto:hello.lingora@gmail.com">hello.lingora@gmail.com</a> dengan subjek "Kati privacy".</li>

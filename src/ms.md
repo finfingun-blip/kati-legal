@@ -14,6 +14,7 @@ Kati ialah aplikasi suntingan foto. Kebanyakan ciri berjalan sepenuhnya pada tel
 - **Tiada akaun:** kami tidak meminta nama, e-mel atau nombor telefon. Aplikasi menggunakan ID tanpa nama yang dicipta semasa pemasangan.
 - **Pembayaran:** Google Play mengendalikan semua pembayaran. Kami tidak pernah melihat butiran kad anda.
 - **Statistik penggunaan:** kiraan tanpa nama tentang alat yang digunakan, untuk menambah baik aplikasi. Anda boleh mematikannya dalam Tetapan.
+- **Laporan ranap:** jika aplikasi ranap, laporan teknikal tanpa foto atau maklumat peribadi membantu kami membaikinya. Ia mengikut suis yang sama dengan statistik penggunaan.
 - **Padam bila-bila masa:** di **Saya → Tetapan → Padam data saya**.
 
 ## 2. Akses foto dan kebenaran
@@ -59,6 +60,13 @@ Kati ialah aplikasi suntingan foto. Kebanyakan ciri berjalan sepenuhnya pada tel
 - **Matikan:** **Saya → Tetapan → Hantar statistik penggunaan tanpa nama**. Penghantaran berhenti serta-merta. "Padam data saya" juga menetapkan semula ID statistik.
 - **Disimpan:** 2 bulan dalam Google Analytics, kemudian dipadam.
 
+### 3.7 Laporan ranap (Firebase Crashlytics)
+- **Yang kami kumpul:** apabila aplikasi ranap atau sesuatu alat gagal: model telefon, versi Android, versi aplikasi, tempat masalah berlaku dalam kod aplikasi, dan butiran ini sahaja: alat yang sedang dibuka, saiz foto dalam piksel (contohnya 4000×3000), jumlah memori telefon dan sama ada GPU atau CPU digunakan. Crashlytics juga menambah ID pemasangan rawak yang tidak dikaitkan dengan nama atau akaun anda.
+- **Tidak sekali-kali dikumpul:** foto anda, teks yang anda taip, nama fail, laluan fail atau lokasi anda. Tiada ID pengguna.
+- **Sebab:** untuk mencari dan membaiki punca ranap. Asas undang-undang (EEA/UK): persetujuan anda. Di tempat lain: kepentingan sah kami supaya aplikasi berfungsi dengan baik.
+- **Suis yang sama dengan statistik penggunaan:** mematikan **Hantar statistik penggunaan tanpa nama** juga menghentikan laporan ranap dan memadam laporan yang belum dihantar. Di EEA, UK dan Switzerland, tiada apa-apa dihantar melainkan anda bersetuju dalam borang persetujuan Google.
+- **Disimpan:** 90 hari dalam Firebase Crashlytics, kemudian dipadam.
+
 ## 4. Apa yang kami tidak lakukan
 - Kami tidak menjual data peribadi anda.
 - Kami tidak memuat naik galeri anda atau mana-mana foto yang anda tidak pilih untuk Foto profil AI.
@@ -68,6 +76,7 @@ Kati ialah aplikasi suntingan foto. Kebanyakan ciri berjalan sepenuhnya pada tel
 
 ## 5. Perkongsian
 - **Penyedia perkhidmatan** yang membantu menjalankan aplikasi: Google (Firebase, Cloud Run, Google Play), OpenAI (penghasilan imej Foto profil AI) dan fal (penghasilan imej AI sandaran, apabila OpenAI tidak tersedia atau sibuk).
+- **Laporan ranap** diproses bagi pihak kami oleh Google (Firebase Crashlytics).
 - **Sebab undang-undang:** kami mungkin berkongsi data jika dikehendaki oleh undang-undang.
 - **Perkongsian pilihan anda:** apabila anda berkongsi foto atau klip sebelum/selepas ke aplikasi lain, seperti TikTok, Instagram, Facebook atau X, dasar privasi aplikasi itu terpakai.
 
@@ -85,11 +94,13 @@ Kati ialah aplikasi suntingan foto. Kebanyakan ciri berjalan sepenuhnya pada tel
 | Laporan keputusan (gaya, sebab, nombor permintaan) | Sehingga 24 bulan |
 | Pembilang pencegahan penyalahgunaan | Sehingga 24 bulan |
 | Statistik penggunaan | 2 bulan (Google Analytics), kemudian dipadam |
+| Laporan ranap | 90 hari (Firebase Crashlytics), kemudian dipadam |
 | Data pada telefon anda | Sehingga anda memadamnya atau menyahpasang aplikasi |
 
 ## 8. Pilihan dan hak anda
 - **Padam:** dalam aplikasi, pergi ke **Saya → Tetapan → Padam data saya**. Ini membuang kegemaran, tetapan dan sejarah Foto profil AI pada telefon anda dan pada pelayan kami, serta menetapkan semula ID statistik. Foto yang disimpan, langganan Premium, baki foto AI dan nombor pesanan pek dikekalkan. Lihat [Cara memadam data anda](delete.html).
 - **Statistik penggunaan:** matikan di **Saya → Tetapan → Hantar statistik penggunaan tanpa nama**.
+- **Laporan ranap:** dimatikan dengan suis yang sama. "Padam data saya" juga memadam laporan ranap yang belum dihantar.
 - **Nyahpasang:** menyahpasang aplikasi membuang semua data aplikasi pada telefon anda.
 - **Hak anda:** bergantung pada tempat anda tinggal (contohnya GDPR di EEA/UK, PDPA di Malaysia atau Thailand, UU PDP di Indonesia, LGPD di Brazil atau PDPD Vietnam), anda mungkin berhak mengakses, membetulkan, memadam, membantah atau mengehadkan pemprosesan data anda, dan membuat aduan kepada pihak berkuasa perlindungan data.
 - Untuk menggunakan hak ini, e-mel {EMAIL} dengan subjek "Kati privacy".
@@ -205,6 +216,7 @@ Nakarin Kachatan (Lingora Lab) · Thailand · {EMAIL}
 - Kegemaran (penapis, gaya, resipi) dan semua tetapan pada telefon anda.
 - Sejarah Foto profil AI anda, pada telefon dan pada pelayan kami.
 - ID statistik penggunaan tanpa nama (ID baharu dibuat).
+- Laporan ranap pada telefon anda yang belum dihantar.
 
 ## Apa yang dikekalkan
 - Foto yang anda simpan ke telefon (padam dalam galeri).

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="ms" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Dasar Privasi Kati</title><style>body{font-family:system-ui,-apple-system,'Segoe UI','Noto Sans','Noto Sans Thai','Noto Sans Arabic',sans-serif;max-width:760px;margin:0 auto;padding:24px 18px 64px;line-height:1.65;color:#222}h1{font-size:1.6em}h2{font-size:1.25em;margin-top:1.6em}h3{font-size:1.05em}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ddd;padding:6px 8px;text-align:start;vertical-align:top}nav{font-size:.9em;margin-bottom:18px}nav a{margin-inline-end:10px}code{background:#f4f4f4;padding:0 3px;border-radius:3px}a{color:#c2185b}</style></head><body><nav><a href="../en/privacy.html" lang="en">English</a> <a href="../th/privacy.html" lang="th">ไทย</a> <a href="../id/privacy.html" lang="id">Bahasa Indonesia</a> <a href="../vi/privacy.html" lang="vi">Tiếng Việt</a> <a href="../ms/privacy.html" lang="ms">Bahasa Melayu</a> <a href="../ar/privacy.html" lang="ar">العربية</a> <a href="../es/privacy.html" lang="es">Español</a> <a href="../pt-BR/privacy.html" lang="pt-BR">Português (Brasil)</a></nav>
 <h1>Dasar Privasi Kati</h1>
-<p><strong>Tarikh berkuat kuasa:</strong> 10 December 2026</p>
+<p><strong>Tarikh berkuat kuasa:</strong> 11 December 2026</p>
 <p><strong>Aplikasi:</strong> Kati: Photo Editor &amp; ID Photo (Android, pakej <code dir="ltr">com.mopu.app</code>)</p>
 <p><strong>Penyedia:</strong> Nakarin Kachatan (Lingora Lab), Thailand ("kami")</p>
 <p><strong>Hubungi:</strong> <a dir="ltr" href="mailto:hello.lingora@gmail.com">hello.lingora@gmail.com</a></p>
@@ -13,6 +13,7 @@
 <li><strong>Tiada akaun:</strong> kami tidak meminta nama, e-mel atau nombor telefon. Aplikasi menggunakan ID tanpa nama yang dicipta semasa pemasangan.</li>
 <li><strong>Pembayaran:</strong> Google Play mengendalikan semua pembayaran. Kami tidak pernah melihat butiran kad anda.</li>
 <li><strong>Statistik penggunaan:</strong> kiraan tanpa nama tentang alat yang digunakan, untuk menambah baik aplikasi. Anda boleh mematikannya dalam Tetapan.</li>
+<li><strong>Laporan ranap:</strong> jika aplikasi ranap, laporan teknikal tanpa foto atau maklumat peribadi membantu kami membaikinya. Ia mengikut suis yang sama dengan statistik penggunaan.</li>
 <li><strong>Padam bila-bila masa:</strong> di <strong>Saya → Tetapan → Padam data saya</strong>.</li>
 </ul>
 <h2>2. Akses foto dan kebenaran</h2>
@@ -65,6 +66,14 @@
 <li><strong>Matikan:</strong> <strong>Saya → Tetapan → Hantar statistik penggunaan tanpa nama</strong>. Penghantaran berhenti serta-merta. "Padam data saya" juga menetapkan semula ID statistik.</li>
 <li><strong>Disimpan:</strong> 2 bulan dalam Google Analytics, kemudian dipadam.</li>
 </ul>
+<h3>3.7 Laporan ranap (Firebase Crashlytics)</h3>
+<ul>
+<li><strong>Yang kami kumpul:</strong> apabila aplikasi ranap atau sesuatu alat gagal: model telefon, versi Android, versi aplikasi, tempat masalah berlaku dalam kod aplikasi, dan butiran ini sahaja: alat yang sedang dibuka, saiz foto dalam piksel (contohnya 4000×3000), jumlah memori telefon dan sama ada GPU atau CPU digunakan. Crashlytics juga menambah ID pemasangan rawak yang tidak dikaitkan dengan nama atau akaun anda.</li>
+<li><strong>Tidak sekali-kali dikumpul:</strong> foto anda, teks yang anda taip, nama fail, laluan fail atau lokasi anda. Tiada ID pengguna.</li>
+<li><strong>Sebab:</strong> untuk mencari dan membaiki punca ranap. Asas undang-undang (EEA/UK): persetujuan anda. Di tempat lain: kepentingan sah kami supaya aplikasi berfungsi dengan baik.</li>
+<li><strong>Suis yang sama dengan statistik penggunaan:</strong> mematikan <strong>Hantar statistik penggunaan tanpa nama</strong> juga menghentikan laporan ranap dan memadam laporan yang belum dihantar. Di EEA, UK dan Switzerland, tiada apa-apa dihantar melainkan anda bersetuju dalam borang persetujuan Google.</li>
+<li><strong>Disimpan:</strong> 90 hari dalam Firebase Crashlytics, kemudian dipadam.</li>
+</ul>
 <h2>4. Apa yang kami tidak lakukan</h2>
 <ul>
 <li>Kami tidak menjual data peribadi anda.</li>
@@ -76,6 +85,7 @@
 <h2>5. Perkongsian</h2>
 <ul>
 <li><strong>Penyedia perkhidmatan</strong> yang membantu menjalankan aplikasi: Google (Firebase, Cloud Run, Google Play), OpenAI (penghasilan imej Foto profil AI) dan fal (penghasilan imej AI sandaran, apabila OpenAI tidak tersedia atau sibuk).</li>
+<li><strong>Laporan ranap</strong> diproses bagi pihak kami oleh Google (Firebase Crashlytics).</li>
 <li><strong>Sebab undang-undang:</strong> kami mungkin berkongsi data jika dikehendaki oleh undang-undang.</li>
 <li><strong>Perkongsian pilihan anda:</strong> apabila anda berkongsi foto atau klip sebelum/selepas ke aplikasi lain, seperti TikTok, Instagram, Facebook atau X, dasar privasi aplikasi itu terpakai.</li>
 </ul>
@@ -85,11 +95,12 @@
 <li>Jika dikehendaki, pemindahan ini dilindungi oleh klausa kontrak standard penyedia.</li>
 </ul>
 <h2>7. Tempoh simpanan</h2>
-<table><thead><tr><th>Data</th><th>Berapa lama disimpan</th></tr></thead><tbody><tr><td>Foto dan keputusan Foto profil AI</td><td>Dipadam sejurus selepas diproses di pelayan kami</td></tr><tr><td>Senarai sejarah Foto profil AI</td><td>Sehingga anda memadamnya atau menggunakan "Padam data saya"</td></tr><tr><td>Foto AI Premium dan status langganan</td><td>Selagi aplikasi dipasang; foto AI Premium kembali apabila anda memulihkan pembelian</td></tr><tr><td>Pek foto AI: baki foto dan nombor pesanan Google Play</td><td>Selagi masih ada foto pek, ditambah 24 bulan, supaya boleh dipulihkan</td></tr><tr><td>Laporan keputusan (gaya, sebab, nombor permintaan)</td><td>Sehingga 24 bulan</td></tr><tr><td>Pembilang pencegahan penyalahgunaan</td><td>Sehingga 24 bulan</td></tr><tr><td>Statistik penggunaan</td><td>2 bulan (Google Analytics), kemudian dipadam</td></tr><tr><td>Data pada telefon anda</td><td>Sehingga anda memadamnya atau menyahpasang aplikasi</td></tr></tbody></table>
+<table><thead><tr><th>Data</th><th>Berapa lama disimpan</th></tr></thead><tbody><tr><td>Foto dan keputusan Foto profil AI</td><td>Dipadam sejurus selepas diproses di pelayan kami</td></tr><tr><td>Senarai sejarah Foto profil AI</td><td>Sehingga anda memadamnya atau menggunakan "Padam data saya"</td></tr><tr><td>Foto AI Premium dan status langganan</td><td>Selagi aplikasi dipasang; foto AI Premium kembali apabila anda memulihkan pembelian</td></tr><tr><td>Pek foto AI: baki foto dan nombor pesanan Google Play</td><td>Selagi masih ada foto pek, ditambah 24 bulan, supaya boleh dipulihkan</td></tr><tr><td>Laporan keputusan (gaya, sebab, nombor permintaan)</td><td>Sehingga 24 bulan</td></tr><tr><td>Pembilang pencegahan penyalahgunaan</td><td>Sehingga 24 bulan</td></tr><tr><td>Statistik penggunaan</td><td>2 bulan (Google Analytics), kemudian dipadam</td></tr><tr><td>Laporan ranap</td><td>90 hari (Firebase Crashlytics), kemudian dipadam</td></tr><tr><td>Data pada telefon anda</td><td>Sehingga anda memadamnya atau menyahpasang aplikasi</td></tr></tbody></table>
 <h2>8. Pilihan dan hak anda</h2>
 <ul>
 <li><strong>Padam:</strong> dalam aplikasi, pergi ke <strong>Saya → Tetapan → Padam data saya</strong>. Ini membuang kegemaran, tetapan dan sejarah Foto profil AI pada telefon anda dan pada pelayan kami, serta menetapkan semula ID statistik. Foto yang disimpan, langganan Premium, baki foto AI dan nombor pesanan pek dikekalkan. Lihat <a href="delete.html">Cara memadam data anda</a>.</li>
 <li><strong>Statistik penggunaan:</strong> matikan di <strong>Saya → Tetapan → Hantar statistik penggunaan tanpa nama</strong>.</li>
+<li><strong>Laporan ranap:</strong> dimatikan dengan suis yang sama. "Padam data saya" juga memadam laporan ranap yang belum dihantar.</li>
 <li><strong>Nyahpasang:</strong> menyahpasang aplikasi membuang semua data aplikasi pada telefon anda.</li>
 <li><strong>Hak anda:</strong> bergantung pada tempat anda tinggal (contohnya GDPR di EEA/UK, PDPA di Malaysia atau Thailand, UU PDP di Indonesia, LGPD di Brazil atau PDPD Vietnam), anda mungkin berhak mengakses, membetulkan, memadam, membantah atau mengehadkan pemprosesan data anda, dan membuat aduan kepada pihak berkuasa perlindungan data.</li>
 <li>Untuk menggunakan hak ini, e-mel <a dir="ltr" href="mailto:hello.lingora@gmail.com">hello.lingora@gmail.com</a> dengan subjek "Kati privacy".</li>

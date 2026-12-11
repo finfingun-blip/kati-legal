@@ -14,6 +14,7 @@ Kati là ứng dụng chỉnh ảnh. Hầu hết tính năng chạy hoàn toàn 
 - **Không cần tài khoản:** chúng tôi không hỏi tên, email hay số điện thoại. Ứng dụng dùng một mã ẩn danh tạo khi cài đặt.
 - **Thanh toán:** Google Play xử lý mọi khoản thanh toán. Chúng tôi không bao giờ thấy thông tin thẻ của bạn.
 - **Thống kê sử dụng:** đếm ẩn danh công cụ nào được dùng, để cải thiện ứng dụng. Bạn có thể tắt trong Cài đặt.
+- **Báo cáo sự cố:** nếu ứng dụng bị dừng đột ngột, một báo cáo kỹ thuật không có ảnh hay thông tin cá nhân giúp chúng tôi sửa lỗi. Dùng chung nút bật/tắt với thống kê sử dụng.
 - **Xóa bất cứ lúc nào:** tại **Tôi → Cài đặt → Xóa dữ liệu của tôi**.
 
 ## 2. Quyền truy cập ảnh và quyền ứng dụng
@@ -59,6 +60,13 @@ Kati là ứng dụng chỉnh ảnh. Hầu hết tính năng chạy hoàn toàn 
 - **Tắt:** **Tôi → Cài đặt → Gửi thống kê sử dụng ẩn danh**. Việc gửi dừng ngay. "Xóa dữ liệu của tôi" cũng đặt lại mã thống kê.
 - **Lưu giữ:** 2 tháng trong Google Analytics, sau đó xóa.
 
+### 3.7 Báo cáo sự cố (Firebase Crashlytics)
+- **Chúng tôi thu thập:** khi ứng dụng bị dừng đột ngột hoặc một công cụ gặp lỗi: dòng điện thoại, phiên bản Android, phiên bản ứng dụng, vị trí xảy ra lỗi trong mã của ứng dụng, và chỉ các thông tin sau: công cụ đang mở, kích thước ảnh tính bằng pixel (ví dụ 4000×3000), tổng bộ nhớ của điện thoại và việc dùng GPU hay CPU. Crashlytics cũng thêm một mã cài đặt ngẫu nhiên không gắn với tên hay tài khoản của bạn.
+- **Không bao giờ thu thập:** ảnh của bạn, chữ bạn gõ, tên tệp, đường dẫn tệp hay vị trí của bạn. Không có mã người dùng.
+- **Lý do:** để tìm và sửa nguyên nhân ứng dụng bị dừng. Cơ sở pháp lý (EEA/Vương quốc Anh): sự đồng ý của bạn. Nơi khác: lợi ích chính đáng của chúng tôi để ứng dụng hoạt động tốt.
+- **Dùng chung nút với thống kê sử dụng:** tắt **Gửi thống kê sử dụng ẩn danh** cũng dừng báo cáo sự cố và xóa các báo cáo chưa gửi. Ở EEA, Vương quốc Anh và Thụy Sĩ, không gửi gì trừ khi bạn đồng ý trong biểu mẫu đồng ý của Google.
+- **Lưu giữ:** 90 ngày trong Firebase Crashlytics, sau đó xóa.
+
 ## 4. Những điều chúng tôi không làm
 - Chúng tôi không bán dữ liệu cá nhân của bạn.
 - Chúng tôi không tải lên thư viện ảnh hay bất kỳ ảnh nào bạn không chọn cho Ảnh hồ sơ AI.
@@ -68,6 +76,7 @@ Kati là ứng dụng chỉnh ảnh. Hầu hết tính năng chạy hoàn toàn 
 
 ## 5. Chia sẻ dữ liệu
 - **Nhà cung cấp dịch vụ** giúp vận hành ứng dụng: Google (Firebase, Cloud Run, Google Play), OpenAI (tạo ảnh cho Ảnh hồ sơ AI) và fal (tạo ảnh AI dự phòng, khi OpenAI không khả dụng hoặc quá tải).
+- **Báo cáo sự cố** được Google (Firebase Crashlytics) xử lý cho chúng tôi.
 - **Lý do pháp lý:** chúng tôi có thể chia sẻ dữ liệu nếu pháp luật yêu cầu.
 - **Chia sẻ do bạn chọn:** khi bạn chia sẻ ảnh hoặc clip trước/sau sang ứng dụng khác như TikTok, Instagram, Facebook hoặc X, chính sách quyền riêng tư của ứng dụng đó sẽ áp dụng.
 
@@ -85,11 +94,13 @@ Kati là ứng dụng chỉnh ảnh. Hầu hết tính năng chạy hoàn toàn 
 | Báo cáo kết quả (kiểu, lý do, mã yêu cầu) | Tối đa 24 tháng |
 | Bộ đếm chống lạm dụng | Tối đa 24 tháng |
 | Thống kê sử dụng | 2 tháng (Google Analytics), sau đó xóa |
+| Báo cáo sự cố | 90 ngày (Firebase Crashlytics), sau đó xóa |
 | Dữ liệu trên điện thoại | Đến khi bạn xóa hoặc gỡ ứng dụng |
 
 ## 8. Lựa chọn và quyền của bạn
 - **Xóa:** trong ứng dụng, vào **Tôi → Cài đặt → Xóa dữ liệu của tôi**. Thao tác này xóa mục yêu thích, cài đặt và lịch sử Ảnh hồ sơ AI trên điện thoại và trên máy chủ, đồng thời đặt lại mã thống kê. Ảnh đã lưu, gói Premium, ảnh AI còn lại và mã đơn hàng của các gói ảnh vẫn được giữ. Xem [Cách xóa dữ liệu của bạn](delete.html).
 - **Thống kê sử dụng:** tắt tại **Tôi → Cài đặt → Gửi thống kê sử dụng ẩn danh**.
+- **Báo cáo sự cố:** tắt bằng cùng nút đó. "Xóa dữ liệu của tôi" cũng xóa các báo cáo sự cố chưa gửi.
 - **Gỡ cài đặt:** gỡ ứng dụng sẽ xóa toàn bộ dữ liệu ứng dụng trên điện thoại.
 - **Quyền của bạn:** tùy nơi bạn sống (ví dụ GDPR ở EEA/Vương quốc Anh, PDPA ở Thái Lan, Indonesia hoặc Malaysia, LGPD ở Brazil, hay Nghị định bảo vệ dữ liệu cá nhân của Việt Nam), bạn có thể có quyền truy cập, sửa, xóa, phản đối hoặc hạn chế việc xử lý dữ liệu, và khiếu nại với cơ quan bảo vệ dữ liệu.
 - Để thực hiện các quyền này, gửi email đến {EMAIL} với tiêu đề "Kati privacy".
@@ -205,6 +216,7 @@ Nakarin Kachatan (Lingora Lab) · Thái Lan · {EMAIL}
 - Mục yêu thích (bộ lọc, kiểu, công thức) và mọi cài đặt trên điện thoại.
 - Lịch sử Ảnh hồ sơ AI, trên điện thoại và trên máy chủ của chúng tôi.
 - Mã thống kê sử dụng ẩn danh (tạo mã mới).
+- Báo cáo sự cố trên điện thoại chưa được gửi.
 
 ## Những gì được giữ lại
 - Ảnh bạn đã lưu vào điện thoại (xóa trong thư viện ảnh).

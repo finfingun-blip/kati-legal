@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="es" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Política de privacidad de Kati</title><style>body{font-family:system-ui,-apple-system,'Segoe UI','Noto Sans','Noto Sans Thai','Noto Sans Arabic',sans-serif;max-width:760px;margin:0 auto;padding:24px 18px 64px;line-height:1.65;color:#222}h1{font-size:1.6em}h2{font-size:1.25em;margin-top:1.6em}h3{font-size:1.05em}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ddd;padding:6px 8px;text-align:start;vertical-align:top}nav{font-size:.9em;margin-bottom:18px}nav a{margin-inline-end:10px}code{background:#f4f4f4;padding:0 3px;border-radius:3px}a{color:#c2185b}</style></head><body><nav><a href="../en/privacy.html" lang="en">English</a> <a href="../th/privacy.html" lang="th">ไทย</a> <a href="../id/privacy.html" lang="id">Bahasa Indonesia</a> <a href="../vi/privacy.html" lang="vi">Tiếng Việt</a> <a href="../ms/privacy.html" lang="ms">Bahasa Melayu</a> <a href="../ar/privacy.html" lang="ar">العربية</a> <a href="../es/privacy.html" lang="es">Español</a> <a href="../pt-BR/privacy.html" lang="pt-BR">Português (Brasil)</a></nav>
 <h1>Política de privacidad de Kati</h1>
-<p><strong>Fecha de entrada en vigor:</strong> 10 December 2026</p>
+<p><strong>Fecha de entrada en vigor:</strong> 11 December 2026</p>
 <p><strong>App:</strong> Kati: Photo Editor &amp; ID Photo (Android, paquete <code dir="ltr">com.mopu.app</code>)</p>
 <p><strong>Proveedor:</strong> Nakarin Kachatan (Lingora Lab), Tailandia ("nosotros")</p>
 <p><strong>Contacto:</strong> <a dir="ltr" href="mailto:hello.lingora@gmail.com">hello.lingora@gmail.com</a></p>
@@ -13,6 +13,7 @@
 <li><strong>Sin cuenta:</strong> no pedimos tu nombre, correo ni número de teléfono. La app usa un ID anónimo creado al instalarla.</li>
 <li><strong>Pagos:</strong> Google Play gestiona todos los pagos. Nunca vemos los datos de tu tarjeta.</li>
 <li><strong>Estadísticas de uso:</strong> conteos anónimos de qué herramientas se usan, para mejorar la app. Puedes desactivarlas en Configuración.</li>
+<li><strong>Informes de fallos:</strong> si la app se cierra inesperadamente, un informe técnico sin fotos ni datos personales nos ayuda a corregirlo. Usa el mismo interruptor que las estadísticas de uso.</li>
 <li><strong>Elimina cuando quieras:</strong> en <strong>Yo → Configuración → Eliminar mis datos</strong>.</li>
 </ul>
 <h2>2. Acceso a fotos y permisos</h2>
@@ -65,6 +66,14 @@
 <li><strong>Desactivar:</strong> <strong>Yo → Configuración → Enviar estadísticas de uso anónimas</strong>. El envío se detiene al instante. "Eliminar mis datos" también restablece el ID de estadísticas.</li>
 <li><strong>Conservación:</strong> 2 meses en Google Analytics y luego se eliminan.</li>
 </ul>
+<h3>3.7 Informes de fallos (Firebase Crashlytics)</h3>
+<ul>
+<li><strong>Qué recopilamos:</strong> cuando la app se cierra inesperadamente o una herramienta falla: el modelo del teléfono, la versión de Android, la versión de la app, el lugar del código de la app donde ocurrió el problema y solo estos detalles: la herramienta abierta, el tamaño de la foto en píxeles (por ejemplo, 4000×3000), la memoria total del teléfono y si se usó la GPU o la CPU. Crashlytics también agrega un ID de instalación aleatorio que no está vinculado a tu nombre ni a tu cuenta.</li>
+<li><strong>Nunca se recopila:</strong> tus fotos, el texto que escribes, nombres ni rutas de archivos ni tu ubicación. Sin ID de usuario.</li>
+<li><strong>Por qué:</strong> para encontrar y corregir los fallos. Base legal (EEE/Reino Unido): tu consentimiento. En otros lugares: nuestro interés legítimo en que la app funcione bien.</li>
+<li><strong>El mismo interruptor que las estadísticas de uso:</strong> desactivar <strong>Enviar estadísticas de uso anónimas</strong> también detiene los informes de fallos y borra los que aún no se enviaron. En el EEE, Reino Unido y Suiza no se envía nada a menos que aceptes en el formulario de consentimiento de Google.</li>
+<li><strong>Conservación:</strong> 90 días en Firebase Crashlytics y luego se eliminan.</li>
+</ul>
 <h2>4. Lo que no hacemos</h2>
 <ul>
 <li>No vendemos tus datos personales.</li>
@@ -76,6 +85,7 @@
 <h2>5. Compartir datos</h2>
 <ul>
 <li><strong>Proveedores de servicios</strong> que ayudan a operar la app: Google (Firebase, Cloud Run, Google Play), OpenAI (creación de imágenes de la Foto de perfil con IA) y fal (creación de imágenes con IA de respaldo, cuando OpenAI no está disponible o está saturado).</li>
+<li><strong>Informes de fallos:</strong> los procesa para nosotros Google (Firebase Crashlytics).</li>
 <li><strong>Motivos legales:</strong> podemos compartir datos si la ley lo exige.</li>
 <li><strong>Lo que tú decides compartir:</strong> cuando compartes una foto o un clip de antes/después en otra app, como TikTok, Instagram, Facebook o X, se aplica la política de privacidad de esa app.</li>
 </ul>
@@ -85,11 +95,12 @@
 <li>Cuando se requiere, estas transferencias están protegidas por las cláusulas contractuales tipo de los proveedores.</li>
 </ul>
 <h2>7. Conservación</h2>
-<table><thead><tr><th>Datos</th><th>Cuánto tiempo los guardamos</th></tr></thead><tbody><tr><td>Foto y resultado de la Foto de perfil con IA</td><td>Se borran justo después del procesamiento en nuestro servidor</td></tr><tr><td>Historial de la Foto de perfil con IA</td><td>Hasta que lo borres o uses "Eliminar mis datos"</td></tr><tr><td>Fotos con IA de Premium y estado de la suscripción</td><td>Mientras la app esté instalada; las fotos con IA de Premium vuelven al restaurar tu compra</td></tr><tr><td>Paquetes de fotos con IA: fotos restantes y números de pedido de Google Play</td><td>Mientras queden fotos del paquete, más 24 meses, para poder restaurarlas</td></tr><tr><td>Reportes de resultados (estilo, motivo, número de solicitud)</td><td>Hasta 24 meses</td></tr><tr><td>Contador contra abusos</td><td>Hasta 24 meses</td></tr><tr><td>Estadísticas de uso</td><td>2 meses (Google Analytics) y luego se eliminan</td></tr><tr><td>Datos en tu teléfono</td><td>Hasta que los borres o desinstales la app</td></tr></tbody></table>
+<table><thead><tr><th>Datos</th><th>Cuánto tiempo los guardamos</th></tr></thead><tbody><tr><td>Foto y resultado de la Foto de perfil con IA</td><td>Se borran justo después del procesamiento en nuestro servidor</td></tr><tr><td>Historial de la Foto de perfil con IA</td><td>Hasta que lo borres o uses "Eliminar mis datos"</td></tr><tr><td>Fotos con IA de Premium y estado de la suscripción</td><td>Mientras la app esté instalada; las fotos con IA de Premium vuelven al restaurar tu compra</td></tr><tr><td>Paquetes de fotos con IA: fotos restantes y números de pedido de Google Play</td><td>Mientras queden fotos del paquete, más 24 meses, para poder restaurarlas</td></tr><tr><td>Reportes de resultados (estilo, motivo, número de solicitud)</td><td>Hasta 24 meses</td></tr><tr><td>Contador contra abusos</td><td>Hasta 24 meses</td></tr><tr><td>Estadísticas de uso</td><td>2 meses (Google Analytics) y luego se eliminan</td></tr><tr><td>Informes de fallos</td><td>90 días (Firebase Crashlytics) y luego se eliminan</td></tr><tr><td>Datos en tu teléfono</td><td>Hasta que los borres o desinstales la app</td></tr></tbody></table>
 <h2>8. Tus opciones y derechos</h2>
 <ul>
 <li><strong>Borrar:</strong> en la app, ve a <strong>Yo → Configuración → Eliminar mis datos</strong>. Esto elimina favoritos, ajustes e historial de la Foto de perfil con IA en tu teléfono y en nuestro servidor, y restablece el ID de estadísticas. Se conservan tus fotos guardadas, tu suscripción Premium, tus fotos con IA restantes y los números de pedido de tus paquetes. Consulta <a href="delete.html">Cómo borrar tus datos</a>.</li>
 <li><strong>Estadísticas de uso:</strong> desactívalas en <strong>Yo → Configuración → Enviar estadísticas de uso anónimas</strong>.</li>
+<li><strong>Informes de fallos:</strong> se desactivan con el mismo interruptor. "Eliminar mis datos" también borra los informes de fallos que aún no se enviaron.</li>
 <li><strong>Desinstalar:</strong> al desinstalar la app se eliminan todos sus datos de tu teléfono.</li>
 <li><strong>Tus derechos:</strong> según dónde vivas (por ejemplo, el RGPD en el EEE/Reino Unido, la LFPDPPP en México o la LGPD en Brasil), puedes tener derecho a acceder, rectificar, borrar, oponerte o limitar el tratamiento de tus datos, y a presentar una queja ante tu autoridad de protección de datos.</li>
 <li>Para ejercer estos derechos, escribe a <a dir="ltr" href="mailto:hello.lingora@gmail.com">hello.lingora@gmail.com</a> con el asunto "Kati privacy".</li>
