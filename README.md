@@ -1,6 +1,6 @@
 # kati-legal
 
-Privacy policy, terms of use and data-deletion page for **Kati: Photo Editor & ID Photo** (`com.mopu.app`),
+Privacy policy, terms of use and data-deletion page for **Kati: Photo Editor & ID Photo** (`com.kati.photo`),
 in 8 languages: en, th, id, vi, ms, ar (right to left), es (Latin America), pt-BR.
 
 - Edit `src/<lang>.md` (three parts: `=== privacy`, `=== terms`, `=== delete`), then build:

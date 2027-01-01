@@ -2,7 +2,7 @@
 # Política de privacidad de Kati
 
 **Fecha de entrada en vigor:** {DATE}
-**App:** Kati: Photo Editor & ID Photo (Android, paquete `com.mopu.app`)
+**App:** Kati: Photo Editor & ID Photo (Android, paquete `com.kati.photo`)
 **Proveedor:** Nakarin Kachatan (Lingora Lab), Tailandia ("nosotros")
 **Contacto:** {EMAIL}
 
@@ -204,7 +204,7 @@ Nakarin Kachatan (Lingora Lab) · Tailandia · {EMAIL}
 === delete
 # Cómo borrar tus datos de Kati
 
-**App:** Kati: Photo Editor & ID Photo (paquete `com.mopu.app`) · **Proveedor:** Nakarin Kachatan (Lingora Lab)
+**App:** Kati: Photo Editor & ID Photo (paquete `com.kati.photo`) · **Proveedor:** Nakarin Kachatan (Lingora Lab)
 
 ## Borrar en la app
 1. Abre Kati y toca **Yo** en la parte inferior.

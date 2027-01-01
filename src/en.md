@@ -2,7 +2,7 @@
 # Kati Privacy Policy
 
 **Effective date:** {DATE}
-**App:** Kati: Photo Editor & ID Photo (Android, package `com.mopu.app`)
+**App:** Kati: Photo Editor & ID Photo (Android, package `com.kati.photo`)
 **Provider:** Nakarin Kachatan (Lingora Lab), Thailand ("we", "us")
 **Contact:** {EMAIL}
 
@@ -204,7 +204,7 @@ Nakarin Kachatan (Lingora Lab) · Thailand · {EMAIL}
 === delete
 # How to delete your Kati data
 
-**App:** Kati: Photo Editor & ID Photo (package `com.mopu.app`) · **Provider:** Nakarin Kachatan (Lingora Lab)
+**App:** Kati: Photo Editor & ID Photo (package `com.kati.photo`) · **Provider:** Nakarin Kachatan (Lingora Lab)
 
 ## Delete in the app
 1. Open Kati and tap **Me** at the bottom.

@@ -2,7 +2,7 @@
 # Dasar Privasi Kati
 
 **Tarikh berkuat kuasa:** {DATE}
-**Aplikasi:** Kati: Photo Editor & ID Photo (Android, pakej `com.mopu.app`)
+**Aplikasi:** Kati: Photo Editor & ID Photo (Android, pakej `com.kati.photo`)
 **Penyedia:** Nakarin Kachatan (Lingora Lab), Thailand ("kami")
 **Hubungi:** {EMAIL}
 
@@ -204,7 +204,7 @@ Nakarin Kachatan (Lingora Lab) · Thailand · {EMAIL}
 === delete
 # Cara memadam data Kati anda
 
-**Aplikasi:** Kati: Photo Editor & ID Photo (pakej `com.mopu.app`) · **Penyedia:** Nakarin Kachatan (Lingora Lab)
+**Aplikasi:** Kati: Photo Editor & ID Photo (pakej `com.kati.photo`) · **Penyedia:** Nakarin Kachatan (Lingora Lab)
 
 ## Padam dalam aplikasi
 1. Buka Kati dan ketik **Saya** di bahagian bawah.
