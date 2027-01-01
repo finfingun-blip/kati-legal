@@ -2,7 +2,7 @@
 # Política de Privacidade do Kati
 
 **Data de vigência:** {DATE}
-**App:** Kati: Photo Editor & ID Photo (Android, pacote `com.kati.photo`)
+**App:** Kati AI Photo Editor (Android, pacote `com.kati.photo`)
 **Fornecedor:** Nakarin Kachatan (Lingora Lab), Tailândia ("nós")
 **Contato:** {EMAIL}
 
@@ -204,7 +204,7 @@ Nakarin Kachatan (Lingora Lab) · Tailândia · {EMAIL}
 === delete
 # Como apagar seus dados do Kati
 
-**App:** Kati: Photo Editor & ID Photo (pacote `com.kati.photo`) · **Fornecedor:** Nakarin Kachatan (Lingora Lab)
+**App:** Kati AI Photo Editor (pacote `com.kati.photo`) · **Fornecedor:** Nakarin Kachatan (Lingora Lab)
 
 ## Apagar no app
 1. Abra o Kati e toque em **Eu** na parte de baixo.

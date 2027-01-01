@@ -2,7 +2,7 @@
 # Kebijakan Privasi Kati
 
 **Tanggal berlaku:** {DATE}
-**Aplikasi:** Kati: Photo Editor & ID Photo (Android, paket `com.kati.photo`)
+**Aplikasi:** Kati AI Photo Editor (Android, paket `com.kati.photo`)
 **Penyedia:** Nakarin Kachatan (Lingora Lab), Thailand ("kami")
 **Kontak:** {EMAIL}
 
@@ -204,7 +204,7 @@ Nakarin Kachatan (Lingora Lab) · Thailand · {EMAIL}
 === delete
 # Cara menghapus data Kati Anda
 
-**Aplikasi:** Kati: Photo Editor & ID Photo (paket `com.kati.photo`) · **Penyedia:** Nakarin Kachatan (Lingora Lab)
+**Aplikasi:** Kati AI Photo Editor (paket `com.kati.photo`) · **Penyedia:** Nakarin Kachatan (Lingora Lab)
 
 ## Hapus di aplikasi
 1. Buka Kati dan ketuk **Saya** di bagian bawah.

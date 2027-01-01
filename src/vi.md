@@ -2,7 +2,7 @@
 # Chính sách quyền riêng tư của Kati
 
 **Ngày hiệu lực:** {DATE}
-**Ứng dụng:** Kati: Photo Editor & ID Photo (Android, gói `com.kati.photo`)
+**Ứng dụng:** Kati AI Photo Editor (Android, gói `com.kati.photo`)
 **Nhà cung cấp:** Nakarin Kachatan (Lingora Lab), Thái Lan ("chúng tôi")
 **Liên hệ:** {EMAIL}
 
@@ -204,7 +204,7 @@ Nakarin Kachatan (Lingora Lab) · Thái Lan · {EMAIL}
 === delete
 # Cách xóa dữ liệu Kati của bạn
 
-**Ứng dụng:** Kati: Photo Editor & ID Photo (gói `com.kati.photo`) · **Nhà cung cấp:** Nakarin Kachatan (Lingora Lab)
+**Ứng dụng:** Kati AI Photo Editor (gói `com.kati.photo`) · **Nhà cung cấp:** Nakarin Kachatan (Lingora Lab)
 
 ## Xóa trong ứng dụng
 1. Mở Kati và nhấn **Tôi** ở phía dưới.

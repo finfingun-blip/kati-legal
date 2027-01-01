@@ -2,7 +2,7 @@
 # سياسة الخصوصية لتطبيق Kati
 
 **تاريخ السريان:** {DATE}
-**التطبيق:** Kati: Photo Editor & ID Photo (أندرويد، الحزمة `com.kati.photo`)
+**التطبيق:** Kati AI Photo Editor (أندرويد، الحزمة `com.kati.photo`)
 **مقدّم الخدمة:** Nakarin Kachatan (Lingora Lab)، تايلاند ("نحن")
 **التواصل:** {EMAIL}
 
@@ -204,7 +204,7 @@ Nakarin Kachatan (Lingora Lab) · تايلاند · {EMAIL}
 === delete
 # كيفية حذف بياناتك في Kati
 
-**التطبيق:** Kati: Photo Editor & ID Photo (الحزمة `com.kati.photo`) · **مقدّم الخدمة:** Nakarin Kachatan (Lingora Lab)
+**التطبيق:** Kati AI Photo Editor (الحزمة `com.kati.photo`) · **مقدّم الخدمة:** Nakarin Kachatan (Lingora Lab)
 
 ## الحذف من التطبيق
 1. افتح Kati وانقر **أنا** في الأسفل.

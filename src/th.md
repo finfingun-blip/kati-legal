@@ -2,7 +2,7 @@
 # นโยบายความเป็นส่วนตัวของ Kati
 
 **วันที่มีผล:** {DATE}
-**แอป:** Kati: Photo Editor & ID Photo (Android แพ็กเกจ `com.kati.photo`)
+**แอป:** Kati AI Photo Editor (Android แพ็กเกจ `com.kati.photo`)
 **ผู้ให้บริการ:** Nakarin Kachatan (Lingora Lab) ประเทศไทย ("เรา")
 **ติดต่อ:** {EMAIL}
 
@@ -204,7 +204,7 @@ Nakarin Kachatan (Lingora Lab) · ประเทศไทย · {EMAIL}
 === delete
 # วิธีลบข้อมูล Kati ของคุณ
 
-**แอป:** Kati: Photo Editor & ID Photo (แพ็กเกจ `com.kati.photo`) · **ผู้ให้บริการ:** Nakarin Kachatan (Lingora Lab)
+**แอป:** Kati AI Photo Editor (แพ็กเกจ `com.kati.photo`) · **ผู้ให้บริการ:** Nakarin Kachatan (Lingora Lab)
 
 ## ลบในแอป
 1. เปิด Kati แล้วแตะ **ฉัน** ที่ด้านล่าง
