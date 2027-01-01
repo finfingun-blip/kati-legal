@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="es" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Política de privacidad de Kati</title><style>body{font-family:system-ui,-apple-system,'Segoe UI','Noto Sans','Noto Sans Thai','Noto Sans Arabic',sans-serif;max-width:760px;margin:0 auto;padding:24px 18px 64px;line-height:1.65;color:#222}h1{font-size:1.6em}h2{font-size:1.25em;margin-top:1.6em}h3{font-size:1.05em}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ddd;padding:6px 8px;text-align:start;vertical-align:top}nav{font-size:.9em;margin-bottom:18px}nav a{margin-inline-end:10px}code{background:#f4f4f4;padding:0 3px;border-radius:3px}a{color:#c2185b}</style></head><body><nav><a href="../en/privacy.html" lang="en">English</a> <a href="../th/privacy.html" lang="th">ไทย</a> <a href="../id/privacy.html" lang="id">Bahasa Indonesia</a> <a href="../vi/privacy.html" lang="vi">Tiếng Việt</a> <a href="../ms/privacy.html" lang="ms">Bahasa Melayu</a> <a href="../ar/privacy.html" lang="ar">العربية</a> <a href="../es/privacy.html" lang="es">Español</a> <a href="../pt-BR/privacy.html" lang="pt-BR">Português (Brasil)</a></nav>
 <h1>Política de privacidad de Kati</h1>
-<p><strong>Fecha de entrada en vigor:</strong> 11 December 2026</p>
+<p><strong>Fecha de entrada en vigor:</strong> 1 January 2027</p>
 <p><strong>App:</strong> Kati AI Photo Editor (Android, paquete <code dir="ltr">com.kati.photo</code>)</p>
 <p><strong>Proveedor:</strong> Nakarin Kachatan (Lingora Lab), Tailandia ("nosotros")</p>
 <p><strong>Contacto:</strong> <a dir="ltr" href="mailto:hello.lingora@gmail.com">hello.lingora@gmail.com</a></p>
 <p>Kati es un editor de fotos. La mayoría de las funciones se ejecutan por completo en tu teléfono. Esta política explica qué sale de tu teléfono, por qué y cómo puedes borrarlo.</p>
 <h2>1. Resumen</h2>
 <ul>
-<li><strong>Edición en el dispositivo:</strong> la edición, las herramientas de belleza, los looks de rostro, el ajuste de cuerpo, el borrado de fondo, las fotos de documento, los filtros y los collages se ejecutan en tu teléfono. Estas fotos <strong>no se suben</strong>.</li>
+<li><strong>Edición en el dispositivo:</strong> la edición, las herramientas de belleza, los looks de rostro, el ajuste de cuerpo, el borrado de fondo, las fotos de documento, los filtros y los collages se ejecutan en tu teléfono. Estas fotos <strong>no se envían a nuestro servidor</strong>.</li>
 <li><strong>Foto de perfil con IA:</strong> solo cuando usas <strong>Foto de perfil con IA</strong>, la foto que eliges se envía a nuestro servidor y a nuestro proveedor de IA (OpenAI, o fal como respaldo cuando OpenAI no está disponible o está saturado) para crear el resultado. Se borra después del procesamiento.</li>
 <li><strong>Sin cuenta:</strong> no pedimos tu nombre, correo ni número de teléfono. La app usa un ID anónimo creado al instalarla.</li>
 <li><strong>Pagos:</strong> Google Play gestiona todos los pagos. Nunca vemos los datos de tu tarjeta.</li>
@@ -22,6 +22,7 @@
 <li><strong>Cámara:</strong> se usa solo cuando abres la cámara dentro de Kati.</li>
 <li><strong>Guardado:</strong> las fotos guardadas van a <code dir="ltr">Pictures/Kati</code> y los PDF de fotos de documento a <code dir="ltr">Documents/Kati</code>.</li>
 <li>Kati no pide permiso para leer todas tus fotos o archivos.</li>
+<li><strong>Copia de seguridad de Android:</strong> en la versión actual (0.1.0), las fotos guardadas dentro de la app (las copias pequeñas de "antes", las fotos tomadas con la cámara de Kati y las máscaras de recorte) pueden incluirse en la copia de seguridad de Android en <strong>tu propio Google Drive</strong>, si la tienes activada en tu teléfono. No se envían a nuestro servidor. La próxima versión las excluirá. Puedes desactivar la copia de seguridad en los ajustes de tu teléfono.</li>
 </ul>
 <h2>3. Datos que procesamos</h2>
 <h3>3.1 Fotos usadas para Foto de perfil con IA</h3>
@@ -50,6 +51,7 @@
 <ul>
 <li><strong>Integridad de la app:</strong> usamos Firebase App Check para confirmar que las solicitudes vienen de la app genuina. Esto ayuda a evitar el abuso de las fotos con IA.</li>
 <li><strong>Configuración remotos:</strong> usamos Firebase Remote Config para activar o desactivar funciones. Esto descarga ajustes a tu teléfono y no sube tus datos personales.</li>
+<li><strong>Registros del servidor:</strong> cuando la app se conecta a nuestro servidor, el registro guarda la dirección IP, la hora y datos técnicos de la solicitud. Se conservan 30 días como máximo y luego se borran automáticamente. Nunca contienen fotos.</li>
 </ul>
 <h3>3.5 Registros contra abusos</h3>
 <ul>
@@ -60,7 +62,8 @@
 <h3>3.6 Estadísticas de uso (Firebase Analytics)</h3>
 <ul>
 <li><strong>Qué recopilamos:</strong> eventos anónimos como abrir la app, abrir o aplicar una herramienta (solo su nombre), guardar (la cantidad de herramientas usadas), abrir la página Premium o la hoja de paquetes (desde qué pantalla) y una compra completada (solo el ID del producto).</li>
-<li><strong>Nunca se recopila:</strong> tus fotos, el texto que escribes, nombres de archivos ni tu ubicación. Sin ID de publicidad, sin Google Signals y sin un ID de usuario vinculado a ti.</li>
+<li><strong>Nunca se recopila:</strong> tus fotos, el texto que escribes, nombres de archivos ni tu ubicación GPS. Sin ID de publicidad, sin Google Signals y sin un ID de usuario vinculado a ti.</li>
+<li><strong>Ubicación aproximada:</strong> no recopilamos tu ubicación GPS. Google Analytics estima tu país y ciudad aproximados a partir de tu dirección IP. Se detiene al desactivar el interruptor de estadísticas de abajo.</li>
 <li><strong>Por qué:</strong> para saber qué herramientas usa la gente y dónde se puede mejorar la app. Base legal (EEE/Reino Unido): tu consentimiento. En otros lugares: nuestro interés legítimo en mejorar la app.</li>
 <li><strong>EEE, Reino Unido y Suiza:</strong> no se recopila nada a menos que aceptes en el formulario de consentimiento de Google.</li>
 <li><strong>Desactivar:</strong> <strong>Yo → Configuración → Enviar estadísticas de uso anónimas</strong>. El envío se detiene al instante. "Eliminar mis datos" también restablece el ID de estadísticas.</li>
@@ -95,7 +98,7 @@
 <li>Cuando se requiere, estas transferencias están protegidas por las cláusulas contractuales tipo de los proveedores.</li>
 </ul>
 <h2>7. Conservación</h2>
-<table><thead><tr><th>Datos</th><th>Cuánto tiempo los guardamos</th></tr></thead><tbody><tr><td>Foto y resultado de la Foto de perfil con IA</td><td>Se borran justo después del procesamiento en nuestro servidor</td></tr><tr><td>Historial de la Foto de perfil con IA</td><td>Hasta que lo borres o uses "Eliminar mis datos"</td></tr><tr><td>Fotos con IA de Premium y estado de la suscripción</td><td>Mientras la app esté instalada; las fotos con IA de Premium vuelven al restaurar tu compra</td></tr><tr><td>Paquetes de fotos con IA: fotos restantes y números de pedido de Google Play</td><td>Mientras queden fotos del paquete, más 24 meses, para poder restaurarlas</td></tr><tr><td>Reportes de resultados (estilo, motivo, número de solicitud)</td><td>Hasta 24 meses</td></tr><tr><td>Contador contra abusos</td><td>Hasta 24 meses</td></tr><tr><td>Estadísticas de uso</td><td>2 meses (Google Analytics) y luego se eliminan</td></tr><tr><td>Informes de fallos</td><td>90 días (Firebase Crashlytics) y luego se eliminan</td></tr><tr><td>Datos en tu teléfono</td><td>Hasta que los borres o desinstales la app</td></tr></tbody></table>
+<table><thead><tr><th>Datos</th><th>Cuánto tiempo los guardamos</th></tr></thead><tbody><tr><td>Foto y resultado de la Foto de perfil con IA</td><td>Se borran justo después del procesamiento en nuestro servidor</td></tr><tr><td>Historial de la Foto de perfil con IA</td><td>Hasta que lo borres o uses "Eliminar mis datos"</td></tr><tr><td>Fotos con IA de Premium y estado de la suscripción</td><td>Se conservan hasta que nos pidas borrarlos; aún no hay borrado automático. Las fotos con IA de Premium vuelven al restaurar tu compra</td></tr><tr><td>Paquetes de fotos con IA: fotos restantes y números de pedido de Google Play</td><td>Se conservan para que puedas restaurarlos, hasta que nos pidas borrarlos; aún no hay borrado automático</td></tr><tr><td>Reportes de resultados (estilo, motivo, número de solicitud)</td><td>Se conserva hasta que nos pidas borrarlo; aún no hay borrado automático</td></tr><tr><td>Contador contra abusos</td><td>Se conserva hasta que nos pidas borrarlo; aún no hay borrado automático</td></tr><tr><td>Registros del servidor (con dirección IP)</td><td>30 días como máximo; luego se borran automáticamente</td></tr><tr><td>Estadísticas de uso</td><td>2 meses (Google Analytics) y luego se eliminan</td></tr><tr><td>Informes de fallos</td><td>90 días (Firebase Crashlytics) y luego se eliminan</td></tr><tr><td>Datos en tu teléfono</td><td>Hasta que los borres o desinstales la app</td></tr></tbody></table>
 <h2>8. Tus opciones y derechos</h2>
 <ul>
 <li><strong>Borrar:</strong> en la app, ve a <strong>Yo → Configuración → Eliminar mis datos</strong>. Esto elimina favoritos, ajustes e historial de la Foto de perfil con IA en tu teléfono y en nuestro servidor, y restablece el ID de estadísticas. Se conservan tus fotos guardadas, tu suscripción Premium, tus fotos con IA restantes y los números de pedido de tus paquetes. Consulta <a href="delete.html">Cómo borrar tus datos</a>.</li>

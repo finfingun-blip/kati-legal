@@ -9,7 +9,7 @@
 Kati adalah aplikasi edit foto. Sebagian besar fitur berjalan sepenuhnya di ponsel Anda. Kebijakan ini menjelaskan data apa yang keluar dari ponsel Anda, untuk apa, dan cara menghapusnya.
 
 ## 1. Ringkasan
-- **Edit di perangkat:** edit, alat kecantikan, look wajah, bentuk tubuh, hapus latar, pas foto, filter, dan kolase berjalan di ponsel Anda. Foto-foto ini **tidak diunggah**.
+- **Edit di perangkat:** edit, alat kecantikan, look wajah, bentuk tubuh, hapus latar, pas foto, filter, dan kolase berjalan di ponsel Anda. Foto-foto ini **tidak dikirim ke server kami**.
 - **Foto profil AI:** hanya saat Anda memakai **Foto profil AI**, satu foto yang Anda pilih dikirim ke server kami dan ke penyedia AI kami (OpenAI, atau fal sebagai cadangan saat OpenAI tidak tersedia atau sedang sibuk) untuk membuat hasilnya. Foto dihapus setelah diproses.
 - **Tanpa akun:** kami tidak meminta nama, email, atau nomor telepon. Aplikasi memakai ID anonim yang dibuat saat dipasang.
 - **Pembayaran:** semua pembayaran ditangani Google Play. Kami tidak pernah melihat data kartu Anda.
@@ -22,6 +22,7 @@ Kati adalah aplikasi edit foto. Sebagian besar fitur berjalan sepenuhnya di pons
 - **Kamera:** dipakai hanya saat Anda membuka kamera di Kati.
 - **Menyimpan:** foto tersimpan di `Pictures/Kati`, dan PDF pas foto di `Documents/Kati`.
 - Kati tidak meminta izin membaca semua foto atau file Anda.
+- **Cadangan Android:** di versi saat ini (0.1.0), foto yang disimpan di dalam aplikasi (salinan kecil "sebelum", foto dari kamera Kati, dan mask potongan latar) dapat ikut dalam cadangan Android ke **Google Drive milik Anda sendiri**, jika pencadangan aktif di ponsel Anda. Foto itu tidak dikirim ke server kami. Versi berikutnya tidak akan menyertakannya. Anda bisa mematikan pencadangan di setelan ponsel.
 
 ## 3. Data yang kami proses
 ### 3.1 Foto untuk Foto profil AI
@@ -46,6 +47,7 @@ Kati adalah aplikasi edit foto. Sebagian besar fitur berjalan sepenuhnya di pons
 ### 3.4 Keaslian aplikasi dan pengaturan
 - **Keaslian aplikasi:** kami memakai Firebase App Check untuk memastikan permintaan berasal dari aplikasi asli. Ini membantu mencegah penyalahgunaan foto AI.
 - **Pengaturan jarak jauh:** kami memakai Firebase Remote Config untuk menyalakan atau mematikan fitur. Ini mengunduh pengaturan ke ponsel Anda dan tidak mengunggah data pribadi Anda.
+- **Log server:** saat aplikasi menghubungi server kami, log mencatat alamat IP, waktu, dan detail teknis permintaan. Log disimpan tidak lebih dari 30 hari, lalu dihapus otomatis. Log tidak pernah berisi foto.
 
 ### 3.5 Catatan pencegahan penyalahgunaan
 - Untuk mencegah penyalahgunaan Foto profil AI serta pemulihan paket atau pengembalian dana berulang, server kami menyimpan penghitung kecil yang terhubung dengan ID anonim Anda dan hasil pemeriksaan keaslian perangkat.
@@ -54,7 +56,8 @@ Kati adalah aplikasi edit foto. Sebagian besar fitur berjalan sepenuhnya di pons
 
 ### 3.6 Statistik penggunaan (Firebase Analytics)
 - **Yang kami kumpulkan:** peristiwa anonim seperti membuka aplikasi, membuka atau menerapkan alat (hanya namanya), menyimpan (jumlah alat yang dipakai), membuka halaman Premium atau lembar paket (dari layar mana), dan pembelian yang selesai (hanya ID produk).
-- **Tidak pernah dikumpulkan:** foto Anda, teks yang Anda ketik, nama file, atau lokasi Anda. Tanpa ID iklan, tanpa Google Signals, dan tanpa ID pengguna yang terkait dengan Anda.
+- **Tidak pernah dikumpulkan:** foto Anda, teks yang Anda ketik, nama file, atau lokasi GPS. Tanpa ID iklan, tanpa Google Signals, dan tanpa ID pengguna yang terkait dengan Anda.
+- **Perkiraan lokasi:** kami tidak mengumpulkan lokasi GPS. Google Analytics memperkirakan negara dan kota Anda secara kasar dari alamat IP. Mematikan sakelar statistik di bawah akan menghentikannya.
 - **Alasannya:** untuk mengetahui alat mana yang dipakai dan bagian aplikasi mana yang perlu diperbaiki. Dasar hukum (EEA/Inggris): persetujuan Anda. Di tempat lain: kepentingan sah kami untuk memperbaiki aplikasi.
 - **EEA, Inggris, dan Swiss:** tidak ada yang dikumpulkan kecuali Anda setuju di formulir persetujuan Google.
 - **Mematikan:** **Saya → Pengaturan → Kirim statistik penggunaan anonim**. Pengiriman langsung berhenti. "Hapus data saya" juga mengatur ulang ID statistik.
@@ -89,10 +92,11 @@ Kati adalah aplikasi edit foto. Sebagian besar fitur berjalan sepenuhnya di pons
 |---|---|
 | Foto dan hasil Foto profil AI | Dihapus segera setelah diproses di server kami |
 | Daftar riwayat Foto profil AI | Sampai Anda menghapusnya atau memakai "Hapus data saya" |
-| Foto AI Premium dan status langganan | Selama aplikasi terpasang; foto AI Premium kembali saat Anda memulihkan pembelian |
-| Paket foto AI: sisa foto dan nomor pesanan Google Play | Selama masih ada foto paket, ditambah 24 bulan, agar dapat dipulihkan |
-| Laporan hasil (gaya, alasan, nomor permintaan) | Hingga 24 bulan |
-| Penghitung pencegahan penyalahgunaan | Hingga 24 bulan |
+| Foto AI Premium dan status langganan | Disimpan sampai Anda meminta kami menghapusnya; belum ada penghapusan otomatis. Foto AI Premium kembali saat Anda memulihkan pembelian |
+| Paket foto AI: sisa foto dan nomor pesanan Google Play | Disimpan agar dapat dipulihkan, sampai Anda meminta kami menghapusnya; belum ada penghapusan otomatis |
+| Laporan hasil (gaya, alasan, nomor permintaan) | Disimpan sampai Anda meminta kami menghapusnya; belum ada penghapusan otomatis |
+| Penghitung pencegahan penyalahgunaan | Disimpan sampai Anda meminta kami menghapusnya; belum ada penghapusan otomatis |
+| Log server (dengan alamat IP) | Tidak lebih dari 30 hari, lalu dihapus otomatis |
 | Statistik penggunaan | 2 bulan (Google Analytics), lalu dihapus |
 | Laporan crash | 90 hari (Firebase Crashlytics), lalu dihapus |
 | Data di ponsel Anda | Sampai Anda menghapusnya atau mencopot aplikasi |
@@ -221,7 +225,9 @@ Nakarin Kachatan (Lingora Lab) · Thailand · {EMAIL}
 ## Yang tetap ada
 - Foto yang Anda simpan di ponsel (hapus lewat galeri).
 - Langganan Premium Anda (kelola atau batalkan di Google Play → Pembayaran & langganan).
-- Sisa foto AI, paket foto AI beserta nomor pesanan Google Play-nya (agar dapat dipulihkan), dan penghitung kecil pencegahan penyalahgunaan tanpa foto atau data pribadi (disimpan hingga 24 bulan).
+- Sisa foto AI, paket foto AI beserta nomor pesanan Google Play-nya (agar dapat dipulihkan), dan penghitung kecil pencegahan penyalahgunaan tanpa foto atau data pribadi (disimpan sampai Anda meminta kami menghapusnya; belum ada penghapusan otomatis).
+- Log server dengan alamat IP Anda (dihapus otomatis dalam 30 hari).
+- Di versi saat ini (0.1.0), salinan foto di dalam aplikasi yang mungkin dicadangkan Android ke Google Drive milik Anda sendiri. Anda bisa menghapusnya di setelan cadangan Google Drive.
 
 Foto yang dipakai untuk Foto profil AI tidak pernah disimpan: foto dihapus dari server kami segera setelah gambar selesai dibuat.
 

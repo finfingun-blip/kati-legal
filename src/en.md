@@ -9,7 +9,7 @@
 Kati is a photo editor. Most features work entirely on your phone. This policy explains what leaves your phone, why, and how you can delete it.
 
 ## 1. Summary
-- **On-device editing:** edits, beauty tools, face looks, body shape, background removal, ID photos, filters and collages run on your phone. These photos are **not uploaded**.
+- **On-device editing:** edits, beauty tools, face looks, body shape, background removal, ID photos, filters and collages run on your phone. These photos are **not sent to our server**.
 - **AI profile photo:** only when you use **AI profile photo** is the one photo you pick sent to our server and to our AI provider (OpenAI, or fal as a backup when OpenAI is unavailable or busy) to create the result. It is deleted after processing.
 - **No account:** we do not ask for your name, email or phone number. The app uses an anonymous ID created on install.
 - **Payments:** Google Play handles all payments. We never see your card details.
@@ -22,6 +22,7 @@ Kati is a photo editor. Most features work entirely on your phone. This policy e
 - **Camera:** used only when you open the camera inside Kati.
 - **Saving:** saved photos go to `Pictures/Kati`, and ID-photo PDFs go to `Documents/Kati`.
 - Kati does not ask for permission to read all your photos or files.
+- **Android backup:** in the current version (0.1.0), photos kept inside the app (the small "before" copies, photos taken with Kati's camera and cut-out masks) may be included in Android's own backup to **your own Google Drive**, if backup is on for your phone. They do not go to our server. The next version will exclude them. You can turn backup off in your phone's settings.
 
 ## 3. Data we process
 ### 3.1 Photos used for AI profile photo
@@ -46,6 +47,7 @@ Kati is a photo editor. Most features work entirely on your phone. This policy e
 ### 3.4 App integrity and settings
 - **App integrity:** we use Firebase App Check to confirm that requests come from the genuine app. This helps prevent abuse of AI photos.
 - **Remote settings:** we use Firebase Remote Config to switch features on or off. This downloads settings to your phone. It does not upload your personal data.
+- **Server logs:** when the app contacts our server, the log records the IP address, the time and technical details of the request. Logs are kept for no more than 30 days, then deleted automatically. They never contain photos.
 
 ### 3.5 Abuse-prevention records
 - To prevent misuse of AI profile photo and repeated abuse of pack restores or refunds, our server keeps a minimal counter linked to your anonymous ID and device-integrity checks.
@@ -54,7 +56,8 @@ Kati is a photo editor. Most features work entirely on your phone. This policy e
 
 ### 3.6 Usage statistics (Firebase Analytics)
 - **What we collect:** anonymous events such as opening the app, opening or applying a tool (its name only), saving (the number of tools used), opening the Premium page or the pack sheet (from which screen) and a completed purchase (the product ID only).
-- **Never collected:** your photos, text you type, file names or your location. No advertising ID, no Google Signals and no user ID linked to you.
+- **Never collected:** your photos, text you type, file names or GPS location. No advertising ID, no Google Signals and no user ID linked to you.
+- **Approximate location:** we do not collect GPS location. Google Analytics estimates your approximate country and city from your IP address. Turning off the statistics switch below stops this.
 - **Why:** to learn which tools people use and where the app can be improved. Legal basis (EEA/UK): your consent. Elsewhere: our legitimate interest in improving the app.
 - **EEA, UK and Switzerland:** nothing is collected unless you agree in Google's consent form.
 - **Turn it off:** **Me → Settings → Send anonymous usage statistics**. Sending stops at once. "Delete my data" also resets the statistics ID.
@@ -89,10 +92,11 @@ Kati is a photo editor. Most features work entirely on your phone. This policy e
 |---|---|
 | Photo you choose for AI profile photo, and the result | Deleted right after processing on our server |
 | AI profile photo history list | Until you delete it or use "Delete my data" |
-| Premium AI photos and subscription status | While the app is installed; Premium AI photos come back when you restore your purchase |
-| AI photo packs: remaining photos and Google Play order numbers | While pack photos remain, plus 24 months, so you can restore them |
-| Result reports (style, reason, request number) | Up to 24 months |
-| Abuse-prevention counter | Up to 24 months |
+| Premium AI photos and subscription status | Kept until you ask us to delete it; there is no automatic deletion yet. Premium AI photos come back when you restore your purchase |
+| AI photo packs: remaining photos and Google Play order numbers | Kept so you can restore them, until you ask us to delete them; there is no automatic deletion yet |
+| Result reports (style, reason, request number) | Kept until you ask us to delete it; there is no automatic deletion yet |
+| Abuse-prevention counter | Kept until you ask us to delete it; there is no automatic deletion yet |
+| Server logs (with IP address) | No more than 30 days, then deleted automatically |
 | Usage statistics | 2 months (Google Analytics), then deleted |
 | Crash reports | 90 days (Firebase Crashlytics), then deleted |
 | Data on your phone | Until you delete it or uninstall the app |
@@ -221,7 +225,9 @@ Nakarin Kachatan (Lingora Lab) · Thailand · {EMAIL}
 ## What is kept
 - Photos you saved to your phone (delete them in your gallery).
 - Your Premium subscription (manage or cancel it in Google Play → Payments & subscriptions).
-- Your remaining AI photos, your AI photo packs and their Google Play order numbers (so you can restore them), and a minimal abuse-prevention counter with no photos or personal details (kept up to 24 months).
+- Your remaining AI photos, your AI photo packs and their Google Play order numbers (so you can restore them), and a minimal abuse-prevention counter with no photos or personal details (kept until you ask us to delete it; there is no automatic deletion yet).
+- Server logs with your IP address (deleted automatically within 30 days).
+- In the current version (0.1.0), a copy of photos kept inside the app that Android may have backed up to your own Google Drive. You can delete it in your Google Drive backup settings.
 
 Photos used for AI profile photo are never kept: they are deleted from our server right after the picture is made.
 

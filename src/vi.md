@@ -9,7 +9,7 @@
 Kati là ứng dụng chỉnh ảnh. Hầu hết tính năng chạy hoàn toàn trên điện thoại của bạn. Chính sách này giải thích dữ liệu nào rời khỏi điện thoại, vì sao, và cách bạn xóa nó.
 
 ## 1. Tóm tắt
-- **Chỉnh sửa trên máy:** chỉnh ảnh, công cụ làm đẹp, kiểu khuôn mặt, chỉnh dáng, xóa nền, ảnh thẻ, bộ lọc và ghép ảnh đều chạy trên điện thoại của bạn. Những ảnh này **không được tải lên**.
+- **Chỉnh sửa trên máy:** chỉnh ảnh, công cụ làm đẹp, kiểu khuôn mặt, chỉnh dáng, xóa nền, ảnh thẻ, bộ lọc và ghép ảnh đều chạy trên điện thoại của bạn. Những ảnh này **không được gửi đến máy chủ của chúng tôi**.
 - **Ảnh hồ sơ AI:** chỉ khi bạn dùng **Ảnh hồ sơ AI**, một ảnh bạn chọn mới được gửi đến máy chủ của chúng tôi và nhà cung cấp AI (OpenAI, hoặc fal làm dự phòng khi OpenAI không khả dụng hoặc quá tải) để tạo kết quả. Ảnh bị xóa sau khi xử lý.
 - **Không cần tài khoản:** chúng tôi không hỏi tên, email hay số điện thoại. Ứng dụng dùng một mã ẩn danh tạo khi cài đặt.
 - **Thanh toán:** Google Play xử lý mọi khoản thanh toán. Chúng tôi không bao giờ thấy thông tin thẻ của bạn.
@@ -22,6 +22,7 @@ Kati là ứng dụng chỉnh ảnh. Hầu hết tính năng chạy hoàn toàn 
 - **Máy ảnh:** chỉ dùng khi bạn mở máy ảnh trong Kati.
 - **Lưu ảnh:** ảnh đã lưu nằm trong `Pictures/Kati`, file PDF ảnh thẻ nằm trong `Documents/Kati`.
 - Kati không xin quyền đọc toàn bộ ảnh hay tệp của bạn.
+- **Bản sao lưu của Android:** trong phiên bản hiện tại (0.1.0), ảnh được giữ trong ứng dụng (bản "trước" cỡ nhỏ, ảnh chụp bằng camera của Kati và mặt nạ tách nền) có thể nằm trong bản sao lưu của Android lên **Google Drive của chính bạn**, nếu điện thoại đang bật sao lưu. Những ảnh này không được gửi đến máy chủ của chúng tôi. Phiên bản tiếp theo sẽ loại trừ chúng. Bạn có thể tắt sao lưu trong cài đặt điện thoại.
 
 ## 3. Dữ liệu chúng tôi xử lý
 ### 3.1 Ảnh dùng cho Ảnh hồ sơ AI
@@ -46,6 +47,7 @@ Kati là ứng dụng chỉnh ảnh. Hầu hết tính năng chạy hoàn toàn 
 ### 3.4 Tính xác thực của ứng dụng và cài đặt
 - **Xác thực ứng dụng:** chúng tôi dùng Firebase App Check để xác nhận yêu cầu đến từ ứng dụng thật, giúp ngăn lạm dụng ảnh AI.
 - **Cài đặt từ xa:** chúng tôi dùng Firebase Remote Config để bật hoặc tắt tính năng. Việc này tải cài đặt về điện thoại, không tải dữ liệu cá nhân của bạn lên.
+- **Nhật ký máy chủ:** khi ứng dụng liên hệ máy chủ của chúng tôi, nhật ký ghi lại địa chỉ IP, thời gian và chi tiết kỹ thuật của yêu cầu. Nhật ký được giữ không quá 30 ngày rồi tự động xóa và không bao giờ chứa ảnh.
 
 ### 3.5 Bản ghi chống lạm dụng
 - Để ngăn lạm dụng Ảnh hồ sơ AI và việc khôi phục gói hoặc yêu cầu hoàn tiền lặp lại, máy chủ giữ một bộ đếm nhỏ gắn với mã ẩn danh và kết quả kiểm tra xác thực thiết bị.
@@ -54,7 +56,8 @@ Kati là ứng dụng chỉnh ảnh. Hầu hết tính năng chạy hoàn toàn 
 
 ### 3.6 Thống kê sử dụng (Firebase Analytics)
 - **Chúng tôi thu thập:** sự kiện ẩn danh như mở ứng dụng, mở hoặc áp dụng một công cụ (chỉ tên công cụ), lưu ảnh (số công cụ đã dùng), mở trang Premium hoặc bảng gói (mở từ màn hình nào) và giao dịch mua hoàn tất (chỉ mã sản phẩm).
-- **Không bao giờ thu thập:** ảnh của bạn, chữ bạn gõ, tên tệp hay vị trí của bạn. Không dùng mã quảng cáo, không dùng Google Signals và không có mã người dùng gắn với bạn.
+- **Không bao giờ thu thập:** ảnh của bạn, chữ bạn gõ, tên tệp hay vị trí GPS. Không dùng mã quảng cáo, không dùng Google Signals và không có mã người dùng gắn với bạn.
+- **Vị trí gần đúng:** chúng tôi không thu thập vị trí GPS. Google Analytics ước tính quốc gia và thành phố gần đúng từ địa chỉ IP của bạn. Tắt công tắc thống kê bên dưới sẽ dừng việc này.
 - **Lý do:** để biết mọi người dùng công cụ nào và cần cải thiện ứng dụng ở đâu. Cơ sở pháp lý (EEA/Vương quốc Anh): sự đồng ý của bạn. Nơi khác: lợi ích chính đáng của chúng tôi trong việc cải thiện ứng dụng.
 - **EEA, Vương quốc Anh và Thụy Sĩ:** không thu thập gì trừ khi bạn đồng ý trong biểu mẫu đồng ý của Google.
 - **Tắt:** **Tôi → Cài đặt → Gửi thống kê sử dụng ẩn danh**. Việc gửi dừng ngay. "Xóa dữ liệu của tôi" cũng đặt lại mã thống kê.
@@ -89,10 +92,11 @@ Kati là ứng dụng chỉnh ảnh. Hầu hết tính năng chạy hoàn toàn 
 |---|---|
 | Ảnh và kết quả Ảnh hồ sơ AI | Xóa ngay sau khi xử lý trên máy chủ |
 | Danh sách lịch sử Ảnh hồ sơ AI | Đến khi bạn xóa hoặc dùng "Xóa dữ liệu của tôi" |
-| Ảnh AI Premium và trạng thái gói | Trong khi ứng dụng còn được cài; ảnh AI Premium quay lại khi bạn khôi phục giao dịch mua |
-| Gói ảnh AI: ảnh còn lại và mã đơn hàng Google Play | Khi gói còn ảnh, cộng thêm 24 tháng, để bạn có thể khôi phục |
-| Báo cáo kết quả (kiểu, lý do, mã yêu cầu) | Tối đa 24 tháng |
-| Bộ đếm chống lạm dụng | Tối đa 24 tháng |
+| Ảnh AI Premium và trạng thái gói | Giữ đến khi bạn yêu cầu chúng tôi xóa; hiện chưa có xóa tự động. Ảnh AI Premium quay lại khi bạn khôi phục giao dịch mua |
+| Gói ảnh AI: ảnh còn lại và mã đơn hàng Google Play | Giữ để bạn có thể khôi phục, đến khi bạn yêu cầu chúng tôi xóa; hiện chưa có xóa tự động |
+| Báo cáo kết quả (kiểu, lý do, mã yêu cầu) | Giữ đến khi bạn yêu cầu chúng tôi xóa; hiện chưa có xóa tự động |
+| Bộ đếm chống lạm dụng | Giữ đến khi bạn yêu cầu chúng tôi xóa; hiện chưa có xóa tự động |
+| Nhật ký máy chủ (có địa chỉ IP) | Không quá 30 ngày, sau đó tự động xóa |
 | Thống kê sử dụng | 2 tháng (Google Analytics), sau đó xóa |
 | Báo cáo sự cố | 90 ngày (Firebase Crashlytics), sau đó xóa |
 | Dữ liệu trên điện thoại | Đến khi bạn xóa hoặc gỡ ứng dụng |
@@ -221,7 +225,9 @@ Nakarin Kachatan (Lingora Lab) · Thái Lan · {EMAIL}
 ## Những gì được giữ lại
 - Ảnh bạn đã lưu vào điện thoại (xóa trong thư viện ảnh).
 - Gói Premium của bạn (quản lý hoặc hủy trong Google Play → Thanh toán và gói thuê bao).
-- Ảnh AI còn lại, các gói ảnh AI cùng mã đơn hàng Google Play (để có thể khôi phục), và một bộ đếm chống lạm dụng nhỏ không có ảnh hay thông tin cá nhân (giữ tối đa 24 tháng).
+- Ảnh AI còn lại, các gói ảnh AI cùng mã đơn hàng Google Play (để có thể khôi phục), và một bộ đếm chống lạm dụng nhỏ không có ảnh hay thông tin cá nhân (giữ đến khi bạn yêu cầu chúng tôi xóa; hiện chưa có xóa tự động).
+- Nhật ký máy chủ có địa chỉ IP của bạn (tự động xóa trong vòng 30 ngày).
+- Trong phiên bản hiện tại (0.1.0), bản sao ảnh trong ứng dụng mà Android có thể đã sao lưu lên Google Drive của chính bạn. Bạn có thể xóa trong phần cài đặt sao lưu của Google Drive.
 
 Ảnh dùng cho Ảnh hồ sơ AI không bao giờ được giữ: ảnh bị xóa khỏi máy chủ ngay sau khi tạo xong.
 

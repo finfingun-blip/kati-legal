@@ -9,7 +9,7 @@
 O Kati é um editor de fotos. A maioria dos recursos funciona totalmente no seu celular. Esta política explica o que sai do seu celular, por quê e como você pode apagar.
 
 ## 1. Resumo
-- **Edição no aparelho:** edição, ferramentas de beleza, looks de rosto, ajuste de corpo, remoção de fundo, fotos 3x4, filtros e colagens funcionam no seu celular. Essas fotos **não são enviadas**.
+- **Edição no aparelho:** edição, ferramentas de beleza, looks de rosto, ajuste de corpo, remoção de fundo, fotos 3x4, filtros e colagens funcionam no seu celular. Essas fotos **não são enviadas para o nosso servidor**.
 - **Foto de perfil com IA:** somente quando você usa o **Foto de perfil com IA**, a foto que você escolhe é enviada ao nosso servidor e ao nosso fornecedor de IA (a OpenAI, ou a fal como reserva quando a OpenAI está indisponível ou sobrecarregada) para criar o resultado. Ela é apagada após o processamento.
 - **Sem conta:** não pedimos seu nome, e-mail ou telefone. O app usa um ID anônimo criado na instalação.
 - **Pagamentos:** o Google Play cuida de todos os pagamentos. Nunca vemos os dados do seu cartão.
@@ -22,6 +22,7 @@ O Kati é um editor de fotos. A maioria dos recursos funciona totalmente no seu 
 - **Câmera:** usada somente quando você abre a câmera dentro do Kati.
 - **Salvar:** as fotos salvas vão para `Pictures/Kati`, e os PDFs de fotos 3x4 para `Documents/Kati`.
 - O Kati não pede permissão para ler todas as suas fotos ou arquivos.
+- **Backup do Android:** na versão atual (0.1.0), as fotos guardadas dentro do app (as cópias pequenas de "antes", as fotos tiradas com a câmera do Kati e as máscaras de recorte) podem entrar no backup do Android para **o seu próprio Google Drive**, se o backup estiver ativado no celular. Elas não são enviadas para o nosso servidor. A próxima versão vai excluí-las. Você pode desativar o backup nas configurações do celular.
 
 ## 3. Dados que tratamos
 ### 3.1 Fotos usadas na Foto de perfil com IA
@@ -46,6 +47,7 @@ O Kati é um editor de fotos. A maioria dos recursos funciona totalmente no seu 
 ### 3.4 Integridade do app e configurações
 - **Integridade do app:** usamos o Firebase App Check para confirmar que as solicitações vêm do app original. Isso ajuda a evitar abuso das fotos com IA.
 - **Configurações remotas:** usamos o Firebase Remote Config para ligar ou desligar recursos. Isso baixa configurações para o seu celular e não envia seus dados pessoais.
+- **Registros do servidor:** quando o app acessa nosso servidor, o registro guarda o endereço IP, o horário e detalhes técnicos da solicitação. Os registros são mantidos por no máximo 30 dias e depois apagados automaticamente. Eles nunca contêm fotos.
 
 ### 3.5 Registros contra abuso
 - Para evitar abuso da Foto de perfil com IA e restaurações de pacotes ou reembolsos repetidos, nosso servidor mantém um contador mínimo ligado ao seu ID anônimo e às verificações de integridade do aparelho.
@@ -54,7 +56,8 @@ O Kati é um editor de fotos. A maioria dos recursos funciona totalmente no seu 
 
 ### 3.6 Estatísticas de uso (Firebase Analytics)
 - **O que coletamos:** eventos anônimos como abrir o app, abrir ou aplicar uma ferramenta (só o nome), salvar (o número de ferramentas usadas), abrir a página Premium ou a folha de pacotes (de qual tela) e uma compra concluída (só o ID do produto).
-- **Nunca coletamos:** suas fotos, o texto que você digita, nomes de arquivos ou sua localização. Sem ID de publicidade, sem Google Signals e sem ID de usuário ligado a você.
+- **Nunca coletamos:** suas fotos, o texto que você digita, nomes de arquivos ou sua localização por GPS. Sem ID de publicidade, sem Google Signals e sem ID de usuário ligado a você.
+- **Localização aproximada:** não coletamos sua localização por GPS. O Google Analytics estima seu país e sua cidade aproximados a partir do endereço IP. Isso para quando você desativa a opção de estatísticas abaixo.
 - **Por quê:** para saber quais ferramentas as pessoas usam e onde o app pode melhorar. Base legal (EEE/Reino Unido): seu consentimento. Em outros lugares: nosso interesse legítimo em melhorar o app.
 - **EEE, Reino Unido e Suíça:** nada é coletado a menos que você concorde no formulário de consentimento do Google.
 - **Desativar:** **Eu → Configurações → Enviar estatísticas de uso anônimas**. O envio para na hora. "Excluir meus dados" também redefine o ID de estatísticas.
@@ -89,10 +92,11 @@ O Kati é um editor de fotos. A maioria dos recursos funciona totalmente no seu 
 |---|---|
 | Foto e resultado da Foto de perfil com IA | Apagados logo após o processamento no nosso servidor |
 | Histórico da Foto de perfil com IA | Até você apagar ou usar "Apagar meus dados" |
-| Fotos com IA do Premium e status da assinatura | Enquanto o app estiver instalado; as fotos com IA do Premium voltam quando você restaura a compra |
-| Pacotes de fotos com IA: fotos restantes e números de pedido do Google Play | Enquanto houver fotos do pacote, mais 24 meses, para você poder restaurá-las |
-| Denúncias de resultado (estilo, motivo, número do pedido) | Até 24 meses |
-| Contador contra abuso | Até 24 meses |
+| Fotos com IA do Premium e status da assinatura | Mantidos até você pedir a exclusão; ainda não há exclusão automática. As fotos com IA do Premium voltam quando você restaura a compra |
+| Pacotes de fotos com IA: fotos restantes e números de pedido do Google Play | Mantidos para você poder restaurá-los, até você pedir a exclusão; ainda não há exclusão automática |
+| Denúncias de resultado (estilo, motivo, número do pedido) | Mantido até você pedir a exclusão; ainda não há exclusão automática |
+| Contador contra abuso | Mantido até você pedir a exclusão; ainda não há exclusão automática |
+| Registros do servidor (com endereço IP) | No máximo 30 dias; depois são apagados automaticamente |
 | Estatísticas de uso | 2 meses (Google Analytics), depois excluídas |
 | Relatórios de falhas | 90 dias (Firebase Crashlytics), depois excluídos |
 | Dados no seu celular | Até você apagar ou desinstalar o app |
@@ -221,7 +225,9 @@ Nakarin Kachatan (Lingora Lab) · Tailândia · {EMAIL}
 ## O que é mantido
 - As fotos que você salvou no celular (apague pela galeria).
 - Sua assinatura Premium (gerencie ou cancele em Google Play → Pagamentos e assinaturas).
-- Suas fotos com IA restantes, seus pacotes de fotos com IA e os números de pedido do Google Play (para você poder restaurá-los), e um contador mínimo contra abuso, sem fotos nem dados pessoais (guardado por até 24 meses).
+- Suas fotos com IA restantes, seus pacotes de fotos com IA e os números de pedido do Google Play (para você poder restaurá-los), e um contador mínimo contra abuso, sem fotos nem dados pessoais (mantido até você pedir a exclusão; ainda não há exclusão automática).
+- Registros do servidor com seu endereço IP (apagados automaticamente em até 30 dias).
+- Na versão atual (0.1.0), uma cópia das fotos guardadas dentro do app que o Android pode ter salvo no seu próprio Google Drive. Você pode apagá-la nas configurações de backup do Google Drive.
 
 As fotos da Foto de perfil com IA nunca são guardadas: são apagadas do nosso servidor logo depois que a imagem fica pronta.
 

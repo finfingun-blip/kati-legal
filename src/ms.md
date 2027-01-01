@@ -9,7 +9,7 @@
 Kati ialah aplikasi suntingan foto. Kebanyakan ciri berjalan sepenuhnya pada telefon anda. Dasar ini menerangkan data yang keluar dari telefon anda, sebabnya, dan cara anda memadamnya.
 
 ## 1. Ringkasan
-- **Suntingan pada peranti:** suntingan, alat kecantikan, gaya wajah, bentuk badan, buang latar, foto pasport, penapis dan kolaj berjalan pada telefon anda. Foto ini **tidak dimuat naik**.
+- **Suntingan pada peranti:** suntingan, alat kecantikan, gaya wajah, bentuk badan, buang latar, foto pasport, penapis dan kolaj berjalan pada telefon anda. Foto ini **tidak dihantar ke pelayan kami**.
 - **Foto profil AI:** hanya apabila anda menggunakan **Foto profil AI**, satu foto yang anda pilih dihantar ke pelayan kami dan penyedia AI kami (OpenAI, atau fal sebagai sandaran apabila OpenAI tidak tersedia atau sibuk) untuk menghasilkan keputusan. Foto dipadam selepas diproses.
 - **Tiada akaun:** kami tidak meminta nama, e-mel atau nombor telefon. Aplikasi menggunakan ID tanpa nama yang dicipta semasa pemasangan.
 - **Pembayaran:** Google Play mengendalikan semua pembayaran. Kami tidak pernah melihat butiran kad anda.
@@ -22,6 +22,7 @@ Kati ialah aplikasi suntingan foto. Kebanyakan ciri berjalan sepenuhnya pada tel
 - **Kamera:** digunakan hanya apabila anda membuka kamera dalam Kati.
 - **Menyimpan:** foto yang disimpan masuk ke `Pictures/Kati`, dan PDF foto pasport masuk ke `Documents/Kati`.
 - Kati tidak meminta kebenaran untuk membaca semua foto atau fail anda.
+- **Sandaran Android:** dalam versi semasa (0.1.0), foto yang disimpan di dalam aplikasi (salinan kecil "sebelum", foto daripada kamera Kati dan topeng potongan latar) mungkin disertakan dalam sandaran Android ke **Google Drive anda sendiri**, jika sandaran dihidupkan pada telefon anda. Foto itu tidak dihantar ke pelayan kami. Versi seterusnya tidak akan menyertakannya. Anda boleh mematikan sandaran dalam tetapan telefon.
 
 ## 3. Data yang kami proses
 ### 3.1 Foto untuk Foto profil AI
@@ -46,6 +47,7 @@ Kati ialah aplikasi suntingan foto. Kebanyakan ciri berjalan sepenuhnya pada tel
 ### 3.4 Integriti aplikasi dan tetapan
 - **Integriti aplikasi:** kami menggunakan Firebase App Check untuk mengesahkan permintaan datang daripada aplikasi sebenar. Ini membantu mencegah penyalahgunaan foto AI.
 - **Tetapan jauh:** kami menggunakan Firebase Remote Config untuk menghidupkan atau mematikan ciri. Ini memuat turun tetapan ke telefon anda dan tidak memuat naik data peribadi anda.
+- **Log pelayan:** apabila aplikasi menghubungi pelayan kami, log merekodkan alamat IP, masa dan butiran teknikal permintaan. Log disimpan tidak lebih daripada 30 hari, kemudian dipadam secara automatik. Log tidak sekali-kali mengandungi foto.
 
 ### 3.5 Rekod pencegahan penyalahgunaan
 - Untuk mencegah penyalahgunaan Foto profil AI dan pemulihan pek atau bayaran balik berulang kali, pelayan kami menyimpan pembilang kecil yang dikaitkan dengan ID tanpa nama anda dan semakan integriti peranti.
@@ -54,7 +56,8 @@ Kati ialah aplikasi suntingan foto. Kebanyakan ciri berjalan sepenuhnya pada tel
 
 ### 3.6 Statistik penggunaan (Firebase Analytics)
 - **Yang kami kumpul:** peristiwa tanpa nama seperti membuka aplikasi, membuka atau menggunakan alat (namanya sahaja), menyimpan (bilangan alat yang digunakan), membuka halaman Premium atau helaian pek (dari skrin mana) dan pembelian yang selesai (ID produk sahaja).
-- **Tidak sekali-kali dikumpul:** foto anda, teks yang anda taip, nama fail atau lokasi anda. Tiada ID pengiklanan, tiada Google Signals dan tiada ID pengguna yang dikaitkan dengan anda.
+- **Tidak sekali-kali dikumpul:** foto anda, teks yang anda taip, nama fail atau lokasi GPS. Tiada ID pengiklanan, tiada Google Signals dan tiada ID pengguna yang dikaitkan dengan anda.
+- **Anggaran lokasi:** kami tidak mengumpul lokasi GPS. Google Analytics menganggarkan negara dan bandar anda secara kasar daripada alamat IP. Mematikan suis statistik di bawah akan menghentikannya.
 - **Sebab:** untuk mengetahui alat yang digunakan dan bahagian aplikasi yang boleh ditambah baik. Asas undang-undang (EEA/UK): persetujuan anda. Di tempat lain: kepentingan sah kami untuk menambah baik aplikasi.
 - **EEA, UK dan Switzerland:** tiada apa-apa dikumpul melainkan anda bersetuju dalam borang persetujuan Google.
 - **Matikan:** **Saya → Tetapan → Hantar statistik penggunaan tanpa nama**. Penghantaran berhenti serta-merta. "Padam data saya" juga menetapkan semula ID statistik.
@@ -89,10 +92,11 @@ Kati ialah aplikasi suntingan foto. Kebanyakan ciri berjalan sepenuhnya pada tel
 |---|---|
 | Foto dan keputusan Foto profil AI | Dipadam sejurus selepas diproses di pelayan kami |
 | Senarai sejarah Foto profil AI | Sehingga anda memadamnya atau menggunakan "Padam data saya" |
-| Foto AI Premium dan status langganan | Selagi aplikasi dipasang; foto AI Premium kembali apabila anda memulihkan pembelian |
-| Pek foto AI: baki foto dan nombor pesanan Google Play | Selagi masih ada foto pek, ditambah 24 bulan, supaya boleh dipulihkan |
-| Laporan keputusan (gaya, sebab, nombor permintaan) | Sehingga 24 bulan |
-| Pembilang pencegahan penyalahgunaan | Sehingga 24 bulan |
+| Foto AI Premium dan status langganan | Disimpan sehingga anda meminta kami memadamnya; belum ada pemadaman automatik. Foto AI Premium kembali apabila anda memulihkan pembelian |
+| Pek foto AI: baki foto dan nombor pesanan Google Play | Disimpan supaya boleh dipulihkan, sehingga anda meminta kami memadamnya; belum ada pemadaman automatik |
+| Laporan keputusan (gaya, sebab, nombor permintaan) | Disimpan sehingga anda meminta kami memadamnya; belum ada pemadaman automatik |
+| Pembilang pencegahan penyalahgunaan | Disimpan sehingga anda meminta kami memadamnya; belum ada pemadaman automatik |
+| Log pelayan (dengan alamat IP) | Tidak lebih daripada 30 hari, kemudian dipadam secara automatik |
 | Statistik penggunaan | 2 bulan (Google Analytics), kemudian dipadam |
 | Laporan ranap | 90 hari (Firebase Crashlytics), kemudian dipadam |
 | Data pada telefon anda | Sehingga anda memadamnya atau menyahpasang aplikasi |
@@ -221,7 +225,9 @@ Nakarin Kachatan (Lingora Lab) · Thailand · {EMAIL}
 ## Apa yang dikekalkan
 - Foto yang anda simpan ke telefon (padam dalam galeri).
 - Langganan Premium anda (urus atau batalkan di Google Play → Pembayaran & langganan).
-- Baki foto AI, pek foto AI berserta nombor pesanan Google Play (supaya boleh dipulihkan), dan pembilang kecil pencegahan penyalahgunaan tanpa foto atau butiran peribadi (disimpan sehingga 24 bulan).
+- Baki foto AI, pek foto AI berserta nombor pesanan Google Play (supaya boleh dipulihkan), dan pembilang kecil pencegahan penyalahgunaan tanpa foto atau butiran peribadi (disimpan sehingga anda meminta kami memadamnya; belum ada pemadaman automatik).
+- Log pelayan dengan alamat IP anda (dipadam secara automatik dalam 30 hari).
+- Dalam versi semasa (0.1.0), salinan foto di dalam aplikasi yang mungkin disandarkan oleh Android ke Google Drive anda sendiri. Anda boleh memadamnya dalam tetapan sandaran Google Drive.
 
 Foto yang digunakan untuk Foto profil AI tidak pernah disimpan: foto dipadam dari pelayan kami sejurus selepas gambar siap dihasilkan.
 

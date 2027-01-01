@@ -1,14 +1,14 @@
 <!DOCTYPE html>
 <html lang="id" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kebijakan Privasi Kati</title><style>body{font-family:system-ui,-apple-system,'Segoe UI','Noto Sans','Noto Sans Thai','Noto Sans Arabic',sans-serif;max-width:760px;margin:0 auto;padding:24px 18px 64px;line-height:1.65;color:#222}h1{font-size:1.6em}h2{font-size:1.25em;margin-top:1.6em}h3{font-size:1.05em}table{border-collapse:collapse;width:100%}td,th{border:1px solid #ddd;padding:6px 8px;text-align:start;vertical-align:top}nav{font-size:.9em;margin-bottom:18px}nav a{margin-inline-end:10px}code{background:#f4f4f4;padding:0 3px;border-radius:3px}a{color:#c2185b}</style></head><body><nav><a href="../en/privacy.html" lang="en">English</a> <a href="../th/privacy.html" lang="th">ไทย</a> <a href="../id/privacy.html" lang="id">Bahasa Indonesia</a> <a href="../vi/privacy.html" lang="vi">Tiếng Việt</a> <a href="../ms/privacy.html" lang="ms">Bahasa Melayu</a> <a href="../ar/privacy.html" lang="ar">العربية</a> <a href="../es/privacy.html" lang="es">Español</a> <a href="../pt-BR/privacy.html" lang="pt-BR">Português (Brasil)</a></nav>
 <h1>Kebijakan Privasi Kati</h1>
-<p><strong>Tanggal berlaku:</strong> 11 December 2026</p>
+<p><strong>Tanggal berlaku:</strong> 1 January 2027</p>
 <p><strong>Aplikasi:</strong> Kati AI Photo Editor (Android, paket <code dir="ltr">com.kati.photo</code>)</p>
 <p><strong>Penyedia:</strong> Nakarin Kachatan (Lingora Lab), Thailand ("kami")</p>
 <p><strong>Kontak:</strong> <a dir="ltr" href="mailto:hello.lingora@gmail.com">hello.lingora@gmail.com</a></p>
 <p>Kati adalah aplikasi edit foto. Sebagian besar fitur berjalan sepenuhnya di ponsel Anda. Kebijakan ini menjelaskan data apa yang keluar dari ponsel Anda, untuk apa, dan cara menghapusnya.</p>
 <h2>1. Ringkasan</h2>
 <ul>
-<li><strong>Edit di perangkat:</strong> edit, alat kecantikan, look wajah, bentuk tubuh, hapus latar, pas foto, filter, dan kolase berjalan di ponsel Anda. Foto-foto ini <strong>tidak diunggah</strong>.</li>
+<li><strong>Edit di perangkat:</strong> edit, alat kecantikan, look wajah, bentuk tubuh, hapus latar, pas foto, filter, dan kolase berjalan di ponsel Anda. Foto-foto ini <strong>tidak dikirim ke server kami</strong>.</li>
 <li><strong>Foto profil AI:</strong> hanya saat Anda memakai <strong>Foto profil AI</strong>, satu foto yang Anda pilih dikirim ke server kami dan ke penyedia AI kami (OpenAI, atau fal sebagai cadangan saat OpenAI tidak tersedia atau sedang sibuk) untuk membuat hasilnya. Foto dihapus setelah diproses.</li>
 <li><strong>Tanpa akun:</strong> kami tidak meminta nama, email, atau nomor telepon. Aplikasi memakai ID anonim yang dibuat saat dipasang.</li>
 <li><strong>Pembayaran:</strong> semua pembayaran ditangani Google Play. Kami tidak pernah melihat data kartu Anda.</li>
@@ -22,6 +22,7 @@
 <li><strong>Kamera:</strong> dipakai hanya saat Anda membuka kamera di Kati.</li>
 <li><strong>Menyimpan:</strong> foto tersimpan di <code dir="ltr">Pictures/Kati</code>, dan PDF pas foto di <code dir="ltr">Documents/Kati</code>.</li>
 <li>Kati tidak meminta izin membaca semua foto atau file Anda.</li>
+<li><strong>Cadangan Android:</strong> di versi saat ini (0.1.0), foto yang disimpan di dalam aplikasi (salinan kecil "sebelum", foto dari kamera Kati, dan mask potongan latar) dapat ikut dalam cadangan Android ke <strong>Google Drive milik Anda sendiri</strong>, jika pencadangan aktif di ponsel Anda. Foto itu tidak dikirim ke server kami. Versi berikutnya tidak akan menyertakannya. Anda bisa mematikan pencadangan di setelan ponsel.</li>
 </ul>
 <h2>3. Data yang kami proses</h2>
 <h3>3.1 Foto untuk Foto profil AI</h3>
@@ -50,6 +51,7 @@
 <ul>
 <li><strong>Keaslian aplikasi:</strong> kami memakai Firebase App Check untuk memastikan permintaan berasal dari aplikasi asli. Ini membantu mencegah penyalahgunaan foto AI.</li>
 <li><strong>Pengaturan jarak jauh:</strong> kami memakai Firebase Remote Config untuk menyalakan atau mematikan fitur. Ini mengunduh pengaturan ke ponsel Anda dan tidak mengunggah data pribadi Anda.</li>
+<li><strong>Log server:</strong> saat aplikasi menghubungi server kami, log mencatat alamat IP, waktu, dan detail teknis permintaan. Log disimpan tidak lebih dari 30 hari, lalu dihapus otomatis. Log tidak pernah berisi foto.</li>
 </ul>
 <h3>3.5 Catatan pencegahan penyalahgunaan</h3>
 <ul>
@@ -60,7 +62,8 @@
 <h3>3.6 Statistik penggunaan (Firebase Analytics)</h3>
 <ul>
 <li><strong>Yang kami kumpulkan:</strong> peristiwa anonim seperti membuka aplikasi, membuka atau menerapkan alat (hanya namanya), menyimpan (jumlah alat yang dipakai), membuka halaman Premium atau lembar paket (dari layar mana), dan pembelian yang selesai (hanya ID produk).</li>
-<li><strong>Tidak pernah dikumpulkan:</strong> foto Anda, teks yang Anda ketik, nama file, atau lokasi Anda. Tanpa ID iklan, tanpa Google Signals, dan tanpa ID pengguna yang terkait dengan Anda.</li>
+<li><strong>Tidak pernah dikumpulkan:</strong> foto Anda, teks yang Anda ketik, nama file, atau lokasi GPS. Tanpa ID iklan, tanpa Google Signals, dan tanpa ID pengguna yang terkait dengan Anda.</li>
+<li><strong>Perkiraan lokasi:</strong> kami tidak mengumpulkan lokasi GPS. Google Analytics memperkirakan negara dan kota Anda secara kasar dari alamat IP. Mematikan sakelar statistik di bawah akan menghentikannya.</li>
 <li><strong>Alasannya:</strong> untuk mengetahui alat mana yang dipakai dan bagian aplikasi mana yang perlu diperbaiki. Dasar hukum (EEA/Inggris): persetujuan Anda. Di tempat lain: kepentingan sah kami untuk memperbaiki aplikasi.</li>
 <li><strong>EEA, Inggris, dan Swiss:</strong> tidak ada yang dikumpulkan kecuali Anda setuju di formulir persetujuan Google.</li>
 <li><strong>Mematikan:</strong> <strong>Saya → Pengaturan → Kirim statistik penggunaan anonim</strong>. Pengiriman langsung berhenti. "Hapus data saya" juga mengatur ulang ID statistik.</li>
@@ -95,7 +98,7 @@
 <li>Bila diwajibkan, transfer ini dilindungi klausul kontrak standar dari penyedia tersebut.</li>
 </ul>
 <h2>7. Masa simpan</h2>
-<table><thead><tr><th>Data</th><th>Berapa lama kami simpan</th></tr></thead><tbody><tr><td>Foto dan hasil Foto profil AI</td><td>Dihapus segera setelah diproses di server kami</td></tr><tr><td>Daftar riwayat Foto profil AI</td><td>Sampai Anda menghapusnya atau memakai "Hapus data saya"</td></tr><tr><td>Foto AI Premium dan status langganan</td><td>Selama aplikasi terpasang; foto AI Premium kembali saat Anda memulihkan pembelian</td></tr><tr><td>Paket foto AI: sisa foto dan nomor pesanan Google Play</td><td>Selama masih ada foto paket, ditambah 24 bulan, agar dapat dipulihkan</td></tr><tr><td>Laporan hasil (gaya, alasan, nomor permintaan)</td><td>Hingga 24 bulan</td></tr><tr><td>Penghitung pencegahan penyalahgunaan</td><td>Hingga 24 bulan</td></tr><tr><td>Statistik penggunaan</td><td>2 bulan (Google Analytics), lalu dihapus</td></tr><tr><td>Laporan crash</td><td>90 hari (Firebase Crashlytics), lalu dihapus</td></tr><tr><td>Data di ponsel Anda</td><td>Sampai Anda menghapusnya atau mencopot aplikasi</td></tr></tbody></table>
+<table><thead><tr><th>Data</th><th>Berapa lama kami simpan</th></tr></thead><tbody><tr><td>Foto dan hasil Foto profil AI</td><td>Dihapus segera setelah diproses di server kami</td></tr><tr><td>Daftar riwayat Foto profil AI</td><td>Sampai Anda menghapusnya atau memakai "Hapus data saya"</td></tr><tr><td>Foto AI Premium dan status langganan</td><td>Disimpan sampai Anda meminta kami menghapusnya; belum ada penghapusan otomatis. Foto AI Premium kembali saat Anda memulihkan pembelian</td></tr><tr><td>Paket foto AI: sisa foto dan nomor pesanan Google Play</td><td>Disimpan agar dapat dipulihkan, sampai Anda meminta kami menghapusnya; belum ada penghapusan otomatis</td></tr><tr><td>Laporan hasil (gaya, alasan, nomor permintaan)</td><td>Disimpan sampai Anda meminta kami menghapusnya; belum ada penghapusan otomatis</td></tr><tr><td>Penghitung pencegahan penyalahgunaan</td><td>Disimpan sampai Anda meminta kami menghapusnya; belum ada penghapusan otomatis</td></tr><tr><td>Log server (dengan alamat IP)</td><td>Tidak lebih dari 30 hari, lalu dihapus otomatis</td></tr><tr><td>Statistik penggunaan</td><td>2 bulan (Google Analytics), lalu dihapus</td></tr><tr><td>Laporan crash</td><td>90 hari (Firebase Crashlytics), lalu dihapus</td></tr><tr><td>Data di ponsel Anda</td><td>Sampai Anda menghapusnya atau mencopot aplikasi</td></tr></tbody></table>
 <h2>8. Pilihan dan hak Anda</h2>
 <ul>
 <li><strong>Hapus:</strong> di aplikasi, buka <strong>Saya → Pengaturan → Hapus data saya</strong>. Ini menghapus favorit, pengaturan, dan riwayat Foto profil AI di ponsel Anda dan di server kami, serta mereset ID statistik. Foto tersimpan, langganan Premium, sisa foto AI, dan nomor pesanan paket tetap ada. Lihat <a href="delete.html">Cara menghapus data Anda</a>.</li>

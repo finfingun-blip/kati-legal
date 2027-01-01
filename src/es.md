@@ -9,7 +9,7 @@
 Kati es un editor de fotos. La mayoría de las funciones se ejecutan por completo en tu teléfono. Esta política explica qué sale de tu teléfono, por qué y cómo puedes borrarlo.
 
 ## 1. Resumen
-- **Edición en el dispositivo:** la edición, las herramientas de belleza, los looks de rostro, el ajuste de cuerpo, el borrado de fondo, las fotos de documento, los filtros y los collages se ejecutan en tu teléfono. Estas fotos **no se suben**.
+- **Edición en el dispositivo:** la edición, las herramientas de belleza, los looks de rostro, el ajuste de cuerpo, el borrado de fondo, las fotos de documento, los filtros y los collages se ejecutan en tu teléfono. Estas fotos **no se envían a nuestro servidor**.
 - **Foto de perfil con IA:** solo cuando usas **Foto de perfil con IA**, la foto que eliges se envía a nuestro servidor y a nuestro proveedor de IA (OpenAI, o fal como respaldo cuando OpenAI no está disponible o está saturado) para crear el resultado. Se borra después del procesamiento.
 - **Sin cuenta:** no pedimos tu nombre, correo ni número de teléfono. La app usa un ID anónimo creado al instalarla.
 - **Pagos:** Google Play gestiona todos los pagos. Nunca vemos los datos de tu tarjeta.
@@ -22,6 +22,7 @@ Kati es un editor de fotos. La mayoría de las funciones se ejecutan por complet
 - **Cámara:** se usa solo cuando abres la cámara dentro de Kati.
 - **Guardado:** las fotos guardadas van a `Pictures/Kati` y los PDF de fotos de documento a `Documents/Kati`.
 - Kati no pide permiso para leer todas tus fotos o archivos.
+- **Copia de seguridad de Android:** en la versión actual (0.1.0), las fotos guardadas dentro de la app (las copias pequeñas de "antes", las fotos tomadas con la cámara de Kati y las máscaras de recorte) pueden incluirse en la copia de seguridad de Android en **tu propio Google Drive**, si la tienes activada en tu teléfono. No se envían a nuestro servidor. La próxima versión las excluirá. Puedes desactivar la copia de seguridad en los ajustes de tu teléfono.
 
 ## 3. Datos que procesamos
 ### 3.1 Fotos usadas para Foto de perfil con IA
@@ -46,6 +47,7 @@ Kati es un editor de fotos. La mayoría de las funciones se ejecutan por complet
 ### 3.4 Integridad de la app y ajustes
 - **Integridad de la app:** usamos Firebase App Check para confirmar que las solicitudes vienen de la app genuina. Esto ayuda a evitar el abuso de las fotos con IA.
 - **Configuración remotos:** usamos Firebase Remote Config para activar o desactivar funciones. Esto descarga ajustes a tu teléfono y no sube tus datos personales.
+- **Registros del servidor:** cuando la app se conecta a nuestro servidor, el registro guarda la dirección IP, la hora y datos técnicos de la solicitud. Se conservan 30 días como máximo y luego se borran automáticamente. Nunca contienen fotos.
 
 ### 3.5 Registros contra abusos
 - Para evitar el abuso de la Foto de perfil con IA y las restauraciones de paquetes o los reembolsos repetidos, nuestro servidor guarda un contador mínimo vinculado a tu ID anónimo y a las comprobaciones de integridad del dispositivo.
@@ -54,7 +56,8 @@ Kati es un editor de fotos. La mayoría de las funciones se ejecutan por complet
 
 ### 3.6 Estadísticas de uso (Firebase Analytics)
 - **Qué recopilamos:** eventos anónimos como abrir la app, abrir o aplicar una herramienta (solo su nombre), guardar (la cantidad de herramientas usadas), abrir la página Premium o la hoja de paquetes (desde qué pantalla) y una compra completada (solo el ID del producto).
-- **Nunca se recopila:** tus fotos, el texto que escribes, nombres de archivos ni tu ubicación. Sin ID de publicidad, sin Google Signals y sin un ID de usuario vinculado a ti.
+- **Nunca se recopila:** tus fotos, el texto que escribes, nombres de archivos ni tu ubicación GPS. Sin ID de publicidad, sin Google Signals y sin un ID de usuario vinculado a ti.
+- **Ubicación aproximada:** no recopilamos tu ubicación GPS. Google Analytics estima tu país y ciudad aproximados a partir de tu dirección IP. Se detiene al desactivar el interruptor de estadísticas de abajo.
 - **Por qué:** para saber qué herramientas usa la gente y dónde se puede mejorar la app. Base legal (EEE/Reino Unido): tu consentimiento. En otros lugares: nuestro interés legítimo en mejorar la app.
 - **EEE, Reino Unido y Suiza:** no se recopila nada a menos que aceptes en el formulario de consentimiento de Google.
 - **Desactivar:** **Yo → Configuración → Enviar estadísticas de uso anónimas**. El envío se detiene al instante. "Eliminar mis datos" también restablece el ID de estadísticas.
@@ -89,10 +92,11 @@ Kati es un editor de fotos. La mayoría de las funciones se ejecutan por complet
 |---|---|
 | Foto y resultado de la Foto de perfil con IA | Se borran justo después del procesamiento en nuestro servidor |
 | Historial de la Foto de perfil con IA | Hasta que lo borres o uses "Eliminar mis datos" |
-| Fotos con IA de Premium y estado de la suscripción | Mientras la app esté instalada; las fotos con IA de Premium vuelven al restaurar tu compra |
-| Paquetes de fotos con IA: fotos restantes y números de pedido de Google Play | Mientras queden fotos del paquete, más 24 meses, para poder restaurarlas |
-| Reportes de resultados (estilo, motivo, número de solicitud) | Hasta 24 meses |
-| Contador contra abusos | Hasta 24 meses |
+| Fotos con IA de Premium y estado de la suscripción | Se conservan hasta que nos pidas borrarlos; aún no hay borrado automático. Las fotos con IA de Premium vuelven al restaurar tu compra |
+| Paquetes de fotos con IA: fotos restantes y números de pedido de Google Play | Se conservan para que puedas restaurarlos, hasta que nos pidas borrarlos; aún no hay borrado automático |
+| Reportes de resultados (estilo, motivo, número de solicitud) | Se conserva hasta que nos pidas borrarlo; aún no hay borrado automático |
+| Contador contra abusos | Se conserva hasta que nos pidas borrarlo; aún no hay borrado automático |
+| Registros del servidor (con dirección IP) | 30 días como máximo; luego se borran automáticamente |
 | Estadísticas de uso | 2 meses (Google Analytics) y luego se eliminan |
 | Informes de fallos | 90 días (Firebase Crashlytics) y luego se eliminan |
 | Datos en tu teléfono | Hasta que los borres o desinstales la app |
@@ -221,7 +225,9 @@ Nakarin Kachatan (Lingora Lab) · Tailandia · {EMAIL}
 ## Qué se conserva
 - Las fotos que guardaste en tu teléfono (bórralas desde la galería).
 - Tu suscripción Premium (adminístrala o cancélala en Google Play → Pagos y suscripciones).
-- Tus fotos con IA restantes, tus paquetes de fotos con IA y sus números de pedido de Google Play (para poder restaurarlos), y un contador mínimo contra abusos sin fotos ni datos personales (se guarda hasta 24 meses).
+- Tus fotos con IA restantes, tus paquetes de fotos con IA y sus números de pedido de Google Play (para poder restaurarlos), y un contador mínimo contra abusos sin fotos ni datos personales (se conserva hasta que nos pidas borrarlo; aún no hay borrado automático).
+- Registros del servidor con tu dirección IP (se borran automáticamente en un plazo de 30 días).
+- En la versión actual (0.1.0), una copia de las fotos guardadas dentro de la app que Android puede haber respaldado en tu propio Google Drive. Puedes borrarla en los ajustes de copias de seguridad de Google Drive.
 
 Las fotos de la Foto de perfil con IA nunca se guardan: se borran de nuestro servidor justo después de crear la imagen.
 

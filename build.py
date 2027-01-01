@@ -7,6 +7,7 @@ LANGS = [("en", "English"), ("th", "ไทย"), ("id", "Bahasa Indonesia"), ("v
          ("ar", "العربية"), ("es", "Español"), ("pt-BR", "Português (Brasil)")]
 EMAIL = "hello.lingora@gmail.com"
 DATE = sys.argv[1] if len(sys.argv) > 1 else "[date of publication]"
+TERMS_DATE = sys.argv[2] if len(sys.argv) > 2 else DATE  # the terms keep their own date when only the policy changes
 
 def inline(s):
     s = html.escape(s, quote=False)
@@ -63,7 +64,7 @@ def main():
         parts = dict(re.findall(r"=== (\w+)\n(.*?)(?=\n=== |\Z)", open(src, encoding="utf-8").read(), re.S))
         os.makedirs(os.path.join(ROOT, code), exist_ok=True)
         for name in ("privacy", "terms", "delete"):
-            text = parts[name].replace("{EMAIL}", EMAIL).replace("{DATE}", DATE)
+            text = parts[name].replace("{EMAIL}", EMAIL).replace("{DATE}", TERMS_DATE if name == "terms" else DATE)
             title = re.search(r"^# (.*)", text, re.M).group(1)
             p = page(code, title, md(text), code == "ar").replace("{name}", f"{name}.html")
             open(os.path.join(ROOT, code, f"{name}.html"), "w", encoding="utf-8", newline="\n").write(p)
