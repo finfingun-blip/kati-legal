@@ -55,7 +55,8 @@ Kati es un editor de fotos. La mayoría de las funciones se ejecutan por complet
 - El contador no contiene fotos ni datos personales.
 
 ### 3.6 Estadísticas de uso (Firebase Analytics)
-- **Qué recopilamos:** eventos anónimos como abrir la app, abrir o aplicar una herramienta (solo su nombre), guardar (la cantidad de herramientas usadas), abrir la página Premium o la hoja de paquetes (desde qué pantalla) y una compra completada (solo el ID del producto).
+- **Qué recopilamos:** eventos anónimos como abrir la app, abrir o aplicar una herramienta (solo su nombre), guardar (la cantidad de herramientas usadas), abrir la página Premium o la hoja de paquetes (desde qué pantalla) y una compra completada.
+- **Compras:** cuando se completa una compra, Google Analytics registra automáticamente el ID del producto, su nombre, el precio, la moneda y la cantidad, y si es una suscripción, una prueba gratuita o un precio de lanzamiento. No recibe los datos de tu tarjeta ni de pago.
 - **Nunca se recopila:** tus fotos, el texto que escribes, nombres de archivos ni tu ubicación GPS. Sin ID de publicidad, sin Google Signals y sin un ID de usuario vinculado a ti.
 - **Ubicación aproximada:** no recopilamos tu ubicación GPS. Google Analytics estima tu país y ciudad aproximados a partir de tu dirección IP. Se detiene al desactivar el interruptor de estadísticas de abajo.
 - **Por qué:** para saber qué herramientas usa la gente y dónde se puede mejorar la app. Base legal (EEE/Reino Unido): tu consentimiento. En otros lugares: nuestro interés legítimo en mejorar la app.

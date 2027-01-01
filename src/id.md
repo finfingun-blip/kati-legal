@@ -55,7 +55,8 @@ Kati adalah aplikasi edit foto. Sebagian besar fitur berjalan sepenuhnya di pons
 - Penghitung ini tidak berisi foto atau data pribadi.
 
 ### 3.6 Statistik penggunaan (Firebase Analytics)
-- **Yang kami kumpulkan:** peristiwa anonim seperti membuka aplikasi, membuka atau menerapkan alat (hanya namanya), menyimpan (jumlah alat yang dipakai), membuka halaman Premium atau lembar paket (dari layar mana), dan pembelian yang selesai (hanya ID produk).
+- **Yang kami kumpulkan:** peristiwa anonim seperti membuka aplikasi, membuka atau menerapkan alat (hanya namanya), menyimpan (jumlah alat yang dipakai), membuka halaman Premium atau lembar paket (dari layar mana), dan pembelian yang selesai.
+- **Pembelian:** untuk pembelian yang selesai, Google Analytics otomatis mencatat ID produk, nama produk, harga, mata uang, dan jumlah, serta apakah itu langganan, uji coba gratis, atau harga perkenalan. Detail kartu atau pembayaran Anda tidak diterima.
 - **Tidak pernah dikumpulkan:** foto Anda, teks yang Anda ketik, nama file, atau lokasi GPS. Tanpa ID iklan, tanpa Google Signals, dan tanpa ID pengguna yang terkait dengan Anda.
 - **Perkiraan lokasi:** kami tidak mengumpulkan lokasi GPS. Google Analytics memperkirakan negara dan kota Anda secara kasar dari alamat IP. Mematikan sakelar statistik di bawah akan menghentikannya.
 - **Alasannya:** untuk mengetahui alat mana yang dipakai dan bagian aplikasi mana yang perlu diperbaiki. Dasar hukum (EEA/Inggris): persetujuan Anda. Di tempat lain: kepentingan sah kami untuk memperbaiki aplikasi.

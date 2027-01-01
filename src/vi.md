@@ -55,7 +55,8 @@ Kati là ứng dụng chỉnh ảnh. Hầu hết tính năng chạy hoàn toàn 
 - Bộ đếm không chứa ảnh hay thông tin cá nhân.
 
 ### 3.6 Thống kê sử dụng (Firebase Analytics)
-- **Chúng tôi thu thập:** sự kiện ẩn danh như mở ứng dụng, mở hoặc áp dụng một công cụ (chỉ tên công cụ), lưu ảnh (số công cụ đã dùng), mở trang Premium hoặc bảng gói (mở từ màn hình nào) và giao dịch mua hoàn tất (chỉ mã sản phẩm).
+- **Chúng tôi thu thập:** sự kiện ẩn danh như mở ứng dụng, mở hoặc áp dụng một công cụ (chỉ tên công cụ), lưu ảnh (số công cụ đã dùng), mở trang Premium hoặc bảng gói (mở từ màn hình nào) và giao dịch mua hoàn tất.
+- **Giao dịch mua:** khi giao dịch mua hoàn tất, Google Analytics tự động ghi lại mã sản phẩm, tên sản phẩm, giá, đơn vị tiền tệ và số lượng, cùng việc đó có phải là gói đăng ký, bản dùng thử miễn phí hay giá ưu đãi ban đầu hay không. Google Analytics không nhận thông tin thẻ hay thanh toán của bạn.
 - **Không bao giờ thu thập:** ảnh của bạn, chữ bạn gõ, tên tệp hay vị trí GPS. Không dùng mã quảng cáo, không dùng Google Signals và không có mã người dùng gắn với bạn.
 - **Vị trí gần đúng:** chúng tôi không thu thập vị trí GPS. Google Analytics ước tính quốc gia và thành phố gần đúng từ địa chỉ IP của bạn. Tắt công tắc thống kê bên dưới sẽ dừng việc này.
 - **Lý do:** để biết mọi người dùng công cụ nào và cần cải thiện ứng dụng ở đâu. Cơ sở pháp lý (EEA/Vương quốc Anh): sự đồng ý của bạn. Nơi khác: lợi ích chính đáng của chúng tôi trong việc cải thiện ứng dụng.
